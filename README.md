@@ -51,7 +51,7 @@ npm run refresh-data -- --dry-run
 npm run refresh-data
 ```
 
-For each of the ten, one request asks a model with web search for up to 15 predictions made since 2023, with a source link for each and a rating for those that have played out. A second request describes the patterns in the ratings, from the data alone. The default model is `gpt-6-astra`, OpenAI's most capable; set `OPENAI_MODEL` to change it. Expect about twenty requests, and OpenAI bills web search per call.
+For each of the ten, one request asks a model with web search for up to 15 predictions made since 2023, with a source link for each and a rating for those that have played out. A second request describes the patterns in the ratings, from the data alone. The default model is `gpt-6-astra`, OpenAI's most capable (or set `OPENAI_MODEL=gpt-6.1-sol` for lower-cost structured passes). If `TYPESAFE_API_KEY` is also set in `.env`, each extracted prediction is audited by TypeSafe System One (`jev-latest`) using a `noul` checkability gate and a 1–3 `score` rubric calibration. Expect about twenty requests, and OpenAI bills web search per call.
 
 The script follows a few rules:
 

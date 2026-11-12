@@ -8,9 +8,9 @@ import path from 'node:path';
 
 const dir = path.resolve(process.argv[2] || 'dist');
 
-// Key shapes (sk-..., sk-proj-...) and the API host.
+// Key shapes (sk-..., sk-proj-...) and API hosts.
 const KEY = /\bsk-(?:proj-|svcacct-|admin-)?[A-Za-z0-9_-]{20,}/;
-const HOST = /api\.openai\.com/i;
+const HOST = /api\.(?:openai\.com|typesafe\.ai)/i;
 const TEXT = new Set(['.js', '.mjs', '.css', '.html', '.json', '.map', '.txt', '.svg']);
 
 if (!fs.existsSync(dir)) {

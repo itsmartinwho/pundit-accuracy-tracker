@@ -70,7 +70,7 @@ const About: React.FC = () => {
 
   return (
     <PageShell title="About">
-      <PageHead title="About" lede="How the scores are worked out, and where the data comes from." />
+      <PageHead title="About" />
 
       <div className="mt-6">
         <Section id="what" title="What this is">

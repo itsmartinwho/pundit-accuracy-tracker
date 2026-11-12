@@ -19,8 +19,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_OUT = path.join(ROOT, 'public/data/sippData.json');
 
 // OpenAI's most capable model as of its models page on 2026-10-20; it supports the
-// Responses API and its web_search tool. Override with OPENAI_MODEL, e.g. gpt-6-luna to spend less.
+// Responses API and its web_search tool. Override with OPENAI_MODEL, e.g. gpt-6.1-sol or gpt-6-luna.
 const MODEL = process.env.OPENAI_MODEL || 'gpt-6-astra';
+const TYPESAFE_API_URL = process.env.TYPESAFE_API_URL || 'https://api.typesafe.ai/v1/systemone';
+const TYPESAFE_MODEL = process.env.TYPESAFE_MODEL || 'jev-latest';
 const SINCE = '2023-01-01';
 const MIN_VERIFIED = 3;
 const CATEGORIES = ['economy', 'politics', 'technology', 'foreign-policy', 'social-trends'];
@@ -210,6 +212,72 @@ function scoresFor(predictions) {
 
 // ------------------------------------------------------------------ the work
 
+// Optional TypeSafe System One (jev-latest) forecast checkability & rubric calibration
+async function calibrateWithSystemOne(prediction) {
+  const apiKey = process.env.TYPESAFE_API_KEY;
+  if (!apiKey) return prediction;
+
+  try {
+    const tasks = [
+      {
+        type: 'noul',
+        name: 'is_checkable_forecast',
+        prompt:
+          'Is predictedOutcome a concrete, falsifiable prediction about a future event or measurable outcome, rather than a vague opinion or value judgment?',
+      },
+    ];
+    if (prediction.verificationStatus === 'verified' && prediction.actualOutcome) {
+      tasks.push({
+        type: 'score',
+        name: 'calibrated_rating',
+        prompt:
+          'Rate how accurately predictedOutcome matched actualOutcome on a 1 to 3 integer scale.',
+        min: 1,
+        max: 3,
+        anchors: {
+          1: 'Did not come true (wrong direction or event did not occur)',
+          2: 'Partly came true (right direction or mechanism, wrong magnitude or timing)',
+          3: 'Came true as stated (accurate on direction, magnitude, and timeframe)',
+        },
+      });
+    }
+
+    const res = await fetch(TYPESAFE_API_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model: TYPESAFE_MODEL,
+        state: {
+          predictedOutcome: prediction.predictedOutcome,
+          timeframe: prediction.timeframe,
+          actualOutcome: prediction.actualOutcome || null,
+        },
+        tasks,
+      }),
+    });
+    if (!res.ok) return prediction;
+    const data = await res.json();
+    const results = data?.results || {};
+    if (results.is_checkable_forecast?.choice === 'no') {
+      return undefined;
+    }
+    if (
+      prediction.verificationStatus === 'verified' &&
+      typeof results.calibrated_rating?.score === 'number'
+    ) {
+      const calibrated = Math.min(3, Math.max(1, Math.round(results.calibrated_rating.score)));
+      prediction.accuracyRating = calibrated;
+      prediction.normalizedScore = round(calibrated / 3);
+    }
+    return prediction;
+  } catch {
+    return prediction;
+  }
+}
+
 async function findPredictions(pundit) {
   const text = await ask({
     search: true,
@@ -234,9 +302,11 @@ Reply with a JSON array and nothing else. If you find none, reply with [].`,
   const seen = new Set();
   const predictions = [];
   for (const raw of parseJsonArray(text)) {
-    const prediction = cleanPrediction(raw, pundit.id, predictions.length);
-    const key = prediction?.predictedOutcome.toLowerCase();
-    if (!prediction || seen.has(key)) continue;
+    const cleaned = cleanPrediction(raw, pundit.id, predictions.length);
+    const key = cleaned?.predictedOutcome.toLowerCase();
+    if (!cleaned || seen.has(key)) continue;
+    const prediction = await calibrateWithSystemOne(cleaned);
+    if (!prediction) continue;
     seen.add(key);
     predictions.push(prediction);
   }

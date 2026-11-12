@@ -16,9 +16,6 @@ const NavBar: React.FC = () => (
         <Link to="/" className="t-name text-[24px] text-foreground no-underline sm:text-[27px]">
           Pundit Accuracy Tracker
         </Link>
-        <Link to="/about#data" className="flag" title="The data is synthetic. How this works.">
-          Illustrative
-        </Link>
       </div>
       <nav aria-label="Main">
         <ul className="flex items-center gap-6">
