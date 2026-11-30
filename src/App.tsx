@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import SippDetail from "./pages/SippDetail";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 
 const queryClient = new QueryClient();
 
@@ -41,6 +42,7 @@ const App = () => (
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
+      <SiteAnalytics />
     </TooltipProvider>
   </QueryClientProvider>
 );
