@@ -1,0 +1,28 @@
+.skip { position: fixed; left: 12px; top: -60px; z-index: 50; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 4px; }
+.skip:focus { top: 12px; }
+.mast-in { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; border-bottom: 3px solid var(--ink); }
+.mast > .wrap { position: relative; border: 0; }
+.mast > .wrap::after { content: ''; position: absolute; left: var(--edge); right: var(--edge); bottom: 0; height: 3px; background: var(--ink); }
+.mast-name { display: flex; align-items: center; gap: 12px; font-size: 29px; }
+.mast-name span { padding-top: 2px; }
+.mast nav { display: flex; gap: clamp(18px, 2.6vw, 40px); font-stretch: 88%; font-weight: 620; font-size: 17px; }
+.mast nav a { position: relative; padding: 10px 0; white-space: nowrap; }
+.mast nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 3px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .25s var(--ease); }
+.mast nav a:hover::after, .mast nav a.active::after { transform: scaleX(1); }
+.foot { margin-top: clamp(80px, 10vw, 150px); padding-bottom: 40px; font-size: 15px; }
+.foot-in { display: flex; gap: 12px 32px; flex-wrap: wrap; position: relative; padding-top: 22px; }
+.foot-in::before { content: ''; position: absolute; left: var(--edge); right: var(--edge); top: 0; height: 3px; background: var(--ink); }
+.foot-in span { margin-right: auto; }
+.foot a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (max-width: 720px) {
+  .mast-in { height: 64px; gap: 14px; }
+  .mast-name { font-size: 22px; gap: 9px; line-height: .9; }
+  .mast-name span { max-width: 4.6em; }
+  .mast-name svg { width: 30px; height: 30px; }
+  .mast nav { gap: 14px; font-size: 15px; font-stretch: 76%; }
+}
+@media (max-width: 380px) {
+  .mast-in { gap: 8px; }
+  .mast-name { font-size: 20px; }
+  .mast nav { gap: 11px; font-size: 14px; }
+}

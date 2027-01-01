@@ -1,6 +1,9 @@
 # Pundit Accuracy Tracker
 
-> Tracks how often prominent pundits' predictions came true, scored 1 to 3 by category. Ships with synthetic demo data.
+> Who should you believe, and about what? Real predictions by well-known commentators, each linked to where it was said and to what happened.
+
+The whole record, with sources, is one file: https://pundit-accuracy-tracker.vercel.app/data/predictions.json
+How predictions are chosen and judged: https://github.com/itsmartinwho/pundit-accuracy-tracker/blob/main/docs/RULES.md
 
 ## Attribution
 

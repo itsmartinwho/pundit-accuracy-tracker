@@ -1,0 +1,2838 @@
+{
+ "0090a226bfe3": {
+  "drop": "told as a story or softened, not a firm forecast"
+ },
+ "01d1456be835": {
+  "drop": "about their own list or bet"
+ },
+ "0283482a6f26": {
+  "drop": "The co-host appears to say it, since Silver then answers 'let me agree with your contrast'"
+ },
+ "02e14778b0fa": {
+  "drop": "He said a tax cut would pass at some point and only hoped for year-end, so the end-2017 date is not his and none replaces it"
+ },
+ "02e5312587d9": {
+  "checked": true,
+  "claim": "Iran's crude oil storage at Kharg Island reaches full capacity in the week of 27 April 2026",
+  "quote": "we’re probably going to see that storage hit full capacity this week",
+  "certainty": "likely",
+  "by": "2026-05-01",
+  "source": {
+   "said": "2026-04-27"
+  }
+ },
+ "03cb31e57843": {
+  "claim": "Democrats win the Senate in 2026",
+  "quote": "reasonably clear favorites to flip the Senate",
+  "source": {
+   "url": "https://www.natesilver.net/p/the-flipr-guide-to-election-night",
+   "title": "The FLIPR guide to Election Night",
+   "said": "2026-11-03"
+  },
+  "checked": true
+ },
+ "04614908027b": {
+  "keep": true,
+  "checked": true,
+  "verdict": "wrong",
+  "what": "Trump got 12% of Black voters, below Gerald Ford’s 15% in 1976.",
+  "on": "2020-11-03",
+  "url": "https://martindicaro.substack.com/p/where-are-the-black-republicans-e76",
+  "title": "Where are the Black Republicans?"
+ },
+ "051ef092e19d": {
+  "checked": true,
+  "by": "2028-11-07",
+  "claim": "Illinois draws an additional Democratic seat in time for the 2028 US elections"
+ },
+ "05b9f44f21f8": {
+  "checked": true,
+  "quote": "rate hike next week is all but certain, likely another, what, 75 basis points"
+ },
+ "067f18ffa71d": {
+  "checked": true,
+  "source": {
+   "said": "2023-09-28"
+  }
+ },
+ "07b100fce92b": {
+  "drop": "It is conditional on Republicans applying the lessons of 2021 and uses 'could'"
+ },
+ "07c2bdfb582d": {
+  "drop": "someone else’s forecast or words"
+ },
+ "0843e36923ba": {
+  "checked": true
+ },
+ "0899ea9cbacd": {
+  "quote": "bet that Democrats walk away in less than two months with both houses",
+  "certainty": "likely",
+  "checked": true
+ },
+ "08a4e2c95295": {
+  "verdict": "unclear",
+  "checked": true,
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/List_of_rallies_for_the_2024_Donald_Trump_presidential_campaign",
+    "title": "List of rallies for the 2024 Donald Trump presidential campaign"
+   }
+  }
+ },
+ "08df88ac8b86": {
+  "drop": "the same call as another one"
+ },
+ "08e9225a9a15": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "099a8cb3cab4": {
+  "claim": "No household robot that can take care of everything appears in 2025",
+  "verdict": "right",
+  "what": "The NEO home robot went on sale in 2025, but it did only basic tasks and could not yet work on its own.",
+  "on": "2025-12-31",
+  "url": "https://www.futura-sciences.com/en/meet-neo-the-first-domestic-humanoid-robot-that-can-do-almost-everything-at-home-for-e430-month_21360/",
+  "title": "Meet NEO, the First Domestic Humanoid Robot That Can Do Almost Everything at Home for €430/Month - Futura-Sciences"
+ },
+ "0a08fca5a78c": {
+  "claim": "Adam Hamilton does not beat Roger Marshall in the 2026 Kansas Senate race",
+  "checked": true
+ },
+ "0aeb1ed31948": {
+  "drop": "the same call as another one"
+ },
+ "0c9b46e799f5": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "0cae753b838a": {
+  "checked": true,
+  "quote": "in the face of antitrust, Facebook stock increases"
+ },
+ "0d46e14a3218": {
+  "drop": "The Lutnick prediction is Ed Elson's, who is answering in this exchange, not Galloway's"
+ },
+ "0e0f37e4ba31": {
+  "verdict": "wrong",
+  "what": "China was still one of the main buyers of Angola’s oil in 2022.",
+  "on": "2022-12-31",
+  "url": "https://www.forumchinaplp.org.mo/en/economic_trade/view/1991",
+  "title": "China was one of the main destinations for Angolan crude oil in 2022｜Forum Macao"
+ },
+ "0e1c77ddc465": {
+  "checked": true
+ },
+ "0e705486e072": {
+  "keep": true,
+  "checked": true,
+  "quote": "explaining why he won’t be",
+  "by": "2024-07-18",
+  "claim": "Donald Trump is not the Republican nominee for president in 2024",
+  "verdict": "wrong",
+  "what": "Republicans formally nominated Donald Trump on 15 July 2024.",
+  "on": "2024-07-15",
+  "url": "https://www.politico.com/news/2024/07/15/donald-trump-gop-presidential-nominee-00168345",
+  "title": "Republicans formally name Trump their presidential nominee - POLITICO"
+ },
+ "0e763f713dfd": {
+  "checked": true,
+  "verdict": "close",
+  "what": "SpaceX passed Tesla in June 2026, less than six months late, when it went public.",
+  "on": "2026-06-12",
+  "url": "https://www.thenationalnews.com/business/markets/2026/06/12/spacex-raises-75bn-in-historic-ipo-to-put-musk-on-verge-of-becoming-worlds-first-trillionaire/",
+  "title": "SpaceX raises $75bn in historic IPO to put Musk on verge of becoming world's first trillionaire"
+ },
+ "0ee7b89f83f1": {
+  "source": {
+   "url": "https://www.newsweek.com/war-inflation-about-get-ugly-opinion-1742906",
+   "title": "The War on Inflation Is About to Get Ugly",
+   "said": "2022-09-14"
+  },
+  "quote": "raise interest rates by another three-quarters of a point when it meets next week",
+  "checked": true,
+  "by": "2022-09-21"
+ },
+ "0f5c6a803473": {
+  "drop": "the same call as another one"
+ },
+ "0f5c977e3879": {
+  "keep": true,
+  "checked": true
+ },
+ "10881d62b323": {
+  "drop": "the same call as another one"
+ },
+ "10e6cba6b697": {
+  "checked": true,
+  "verdict": "right",
+  "what": "Joe Biden won with 51% of the vote and 306 electoral votes.",
+  "on": "2020-11-03",
+  "url": "https://www.factcheck.org/2020/11/no-landslide-for-biden-either/",
+  "title": "No 'Landslide' for Biden, Either - FactCheck.org"
+ },
+ "127689e61446": {
+  "drop": "already arranged or known when said"
+ },
+ "130a2f03e43f": {
+  "drop": "someone else’s forecast or words"
+ },
+ "131976b4b46a": {
+  "checked": true
+ },
+ "131cd66ac8a0": {
+  "keep": true,
+  "checked": true
+ },
+ "1343b1d6054c": {
+  "drop": "too vague to check"
+ },
+ "13686d2a3ded": {
+  "verdict": "wrong",
+  "what": "Shein did not list in 2025. It reached the Hong Kong stock exchange on 1 September 2026.",
+  "on": "2025-12-31",
+  "url": "https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange",
+  "title": "Shein makes lackluster debut on the Hong Kong stock exchange"
+ },
+ "138cc1ee0b66": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "13fe7d65a38e": {
+  "verdict": "unclear",
+  "checked": true,
+  "quote": "TikTok will be banned in the U.S. with above 50% probability",
+  "certainty": "leaning"
+ },
+ "1589ff3617f7": {
+  "drop": "already arranged or known when said"
+ },
+ "15a6faca2a95": {
+  "drop": "Conditional on the antitrust remedy looking like a breakup"
+ },
+ "15ad29def6a2": {
+  "claim": "Social Security and Medicare are not cut in the 2023 debt-ceiling deal",
+  "source": {
+   "url": "https://www.eurasiareview.com/10032023-robert-reich-get-ready-for-two-big-upcoming-theatrical-performances-oped/",
+   "title": "Robert Reich: Get Ready For Two Big Upcoming Theatrical Performances",
+   "said": "2023-03-10"
+  },
+  "checked": true
+ },
+ "15d3dc60c3b2": {
+  "keep": true,
+  "checked": true,
+  "claim": "Democrats lose both houses of Congress in the 2022 midterms",
+  "source": {
+   "said": "2022-11-02"
+  },
+  "verdict": "close",
+  "what": "Republicans won the House in 2022, but Democrats kept the Senate.",
+  "on": "2022-11-08",
+  "url": "https://www.reuters.com/world/us/republicans-one-seat-away-winning-house-us-midterm-vote-2022-11-16/",
+  "title": "Republicans win U.S. House majority, setting stage for divided government | Reuters"
+ },
+ "15d943b13764": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "16a2b9be1415": {
+  "checked": true,
+  "claim": "Donald Trump says by the evening of 3 November 2020 that he definitely won and that the vote should not be counted",
+  "by": "2020-11-03",
+  "quote": "he inevitably says sometime in the next 24 hours that he definitely won",
+  "source": {
+   "said": "2020-11-02",
+   "url": "https://web.archive.org/web/20230926170816/https://www.msnbc.com/transcripts/transcript-rachel-maddow-show-november-2-2020-n1260560"
+  },
+  "verdict": "close",
+  "what": "Trump claimed victory and called for the counting to stop at about 2:20 a.m. on 4 November.",
+  "on": "2020-11-04",
+  "url": "https://www.nytimes.com/2020/11/04/us/politics/election-trump-biden-recap.html",
+  "title": "As America Awaits a Winner, Trump Falsely Claims He Prevailed"
+ },
+ "16d41af082b0": {
+  "keep": true,
+  "checked": true,
+  "verdict": "right",
+  "what": "Trump won 312 electoral votes, up from 304 in 2016, and this time the popular vote too.",
+  "on": "2024-11-05",
+  "url": "https://www.presidency.ucsb.edu/statistics/data/presidential-election-mandates",
+  "title": "Presidential Election Margin of Victory | The American Presidency Project"
+ },
+ "16ebde73f248": {
+  "verdict": "wrong",
+  "what": "Israel struck Iran’s nuclear sites on 13 June 2025, almost five months after Trump took office.",
+  "on": "2025-06-13",
+  "url": "https://www.cbsnews.com/news/israeli-airstrikes-iran-nuclear-sites-what-we-know/",
+  "title": "Israeli airstrikes hit multiple Iran nuclear sites. Here’s what we know about them",
+  "checked": true
+ },
+ "1721a68e69e7": {
+  "drop": "too vague to check"
+ },
+ "17271abd0ea4": {
+  "by": "2024-08-22",
+  "claim": "Kamala Harris is at the top of the Democratic ticket in 2024",
+  "checked": true
+ },
+ "1768b41ec185": {
+  "drop": "the same call as another one"
+ },
+ "17a99245c575": {
+  "keep": true,
+  "checked": true,
+  "quote": "likely continue in 2023, with the dollar having one of its worst years ever",
+  "certainty": "likely",
+  "verdict": "wrong",
+  "what": "The dollar fell about 2% in 2023, its first yearly loss since 2020.",
+  "on": "2023-12-31",
+  "url": "https://www.reuters.com/markets/currencies/dollar-snaps-two-year-winning-streak-2024-rate-cut-bets-2023-12-29/",
+  "title": "Dollar sees first yearly loss since 2020"
+ },
+ "17ce590e8942": {
+  "drop": "The quote belongs to another writer's list of predictions; the blog's Victor Davis Hanson item starts afterwards"
+ },
+ "18cf0b411339": {
+  "drop": "the same call as another one"
+ },
+ "19603e4144bb": {
+  "keep": true,
+  "verdict": "wrong",
+  "what": "In January 2026 Musk moved the date to the end of 2026, or 2027 at the latest.",
+  "on": "",
+  "url": "https://www.businesstoday.in/wef-2026/story/wef-summit-davos-2026-elon-musk-ai-software-technology-computing-power-512501-2026-01-22",
+  "title": "Davos 2026: 'AI smarter than any human is coming by next year,' says Elon Musk",
+  "source": {
+   "said": "2024-04-08"
+  },
+  "checked": true
+ },
+ "19c62c69873a": {
+  "drop": "the same call as another one"
+ },
+ "19d28da3dc80": {
+  "drop": "already arranged or known when said"
+ },
+ "1ad358b692b2": {
+  "quote": "I don’t think he’ll last through 2027 as CEO",
+  "checked": true,
+  "topic": "economy"
+ },
+ "1ad3bade98f0": {
+  "verdict": "close",
+  "what": "Tesla built 104,891 cars in the last quarter of 2019, a rate of about 420,000 a year.",
+  "on": "2019-12-31",
+  "url": "https://www.cnbc.com/2020/01/03/tesla-tsla-4q-2019-production-and-delivery-numbers.html",
+  "title": "Tesla 4Q 2019 production and delivery numbers",
+  "checked": true,
+  "quote": "annualized production rate at end of 2019 probably around 500k, ie 10k cars/week",
+  "certainty": "likely"
+ },
+ "1c0245b851a4": {
+  "drop": "the same call as another one"
+ },
+ "1c5054aae3ad": {
+  "checked": true
+ },
+ "1c571ae5d236": {
+  "drop": "someone else’s forecast or words"
+ },
+ "1c58c55d6985": {
+  "drop": "He is recalling in November what he told a friend in spring"
+ },
+ "1c5a42f9598d": {
+  "drop": "already arranged or known when said"
+ },
+ "1d6ff8f5e098": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "1de6b482168a": {
+  "drop": "only if something else happened first"
+ },
+ "1e64fd356a65": {
+  "drop": "He is reciting his earlier 2020 prediction while reviewing it, so this is not a new call made on this date"
+ },
+ "1eb5dedac58d": {
+  "drop": "already arranged or known when said"
+ },
+ "1eeea077c3b5": {
+  "drop": "someone else’s forecast or words"
+ },
+ "1f6ef7aac1b4": {
+  "checked": true
+ },
+ "1f9609bda010": {
+  "drop": "the same call as another one"
+ },
+ "1fca99f4e0bf": {
+  "quote": "I will be genuinely shocked if Democrats hold the House"
+ },
+ "2028adb18c0e": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "20349db92a30": {
+  "drop": "the page does not show who wrote it"
+ },
+ "2082ae24fccb": {
+  "checked": true,
+  "source": {
+   "said": "2020-05-06"
+  },
+  "verdict": "right",
+  "what": "All four rose strongly in 2020 and rose again in 2021, Alphabet by 65% and Amazon by 2.4%.",
+  "on": "2021-12-31",
+  "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/big-tech-adds-us2.5t-in-value-on-robust-2021-gains",
+  "title": "Big tech adds US$2.5t in value on robust 2021 gains - The Business Times"
+ },
+ "209660a15195": {
+  "checked": true
+ },
+ "20cda792b433": {
+  "drop": "already arranged or known when said"
+ },
+ "214f65d62416": {
+  "keep": true,
+  "verdict": "unclear",
+  "what": "A Belgian man’s suicide, reported in March 2023, was linked to his talks with an AI chatbot.",
+  "on": "2023-03-31",
+  "url": "https://www.thetimes.com/business-money/technology/article/ai-chatbot-blamed-for-belgian-mans-suicide-zcjzlztcc?region=global",
+  "title": "AI chatbot blamed for Belgian man’s suicide"
+ },
+ "21804cd63011": {
+  "checked": true,
+  "claim": "Donald Trump escalates the war with Iran by taking over Kharg Island and continuing to bomb Iran alongside Israel",
+  "verdict": "open"
+ },
+ "21d81333f503": {
+  "verdict": "wrong",
+  "what": "Crash reports filed with the US regulator put Tesla’s robotaxis at several times the human crash rate.",
+  "on": "",
+  "url": "https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/",
+  "title": "Tesla’s own Robotaxi data confirms crash rate 3x worse than humans even with monitor",
+  "checked": true,
+  "source": {
+   "url": "https://web.archive.org/web/20250807162918/https://www.etf.com/sections/news/cathie-wood-ai-will-drive-next-new-wave-innovation",
+   "title": "Cathie Wood: AI Will Drive the Next New Wave of Innovation"
+  }
+ },
+ "2235e4149b26": {
+  "keep": true,
+  "verdict": "right",
+  "what": "Republicans lost both the House and the Senate, in what AP called a “midterm wipeout”.",
+  "on": "2026-11-03",
+  "url": "https://apnews.com/article/trump-republicans-midterms-reckoning-fd3114355fa1a4fc479e5a3ae17d1445",
+  "title": "Trump’s grip on the Republican Party in question after the midterm wipeout | AP News"
+ },
+ "22ca4d364372": {
+  "drop": "too vague to check"
+ },
+ "22e4c73576e9": {
+  "drop": "too vague to check"
+ },
+ "230e81527d34": {
+  "drop": "too vague to check"
+ },
+ "232e70483d76": {
+  "drop": "too vague to check"
+ },
+ "2361a00ca376": {
+  "drop": "too vague to check"
+ },
+ "23b517aab6f6": {
+  "checked": true
+ },
+ "2462ceeeeede": {
+  "drop": "too vague to check"
+ },
+ "251abefa689d": {
+  "verdict": "right",
+  "what": "About 7.9 million battery-electric cars were sold in 2022, or 10.7 million with plug-in hybrids.",
+  "on": "2022-12-31",
+  "url": "https://www.trendforce.com/presscenter/news/20230221-11578.html",
+  "title": "Global NEV Sales Rose by More Than 60% YoY to Surpass 10 Million Units for 2022"
+ },
+ "2523888e93b5": {
+  "drop": "the same call as another one"
+ },
+ "2524ae5fc51f": {
+  "quote": "I don't think they're going to cut at this one",
+  "checked": true
+ },
+ "255bef0e59d7": {
+  "drop": "already arranged or known when said"
+ },
+ "260b3c80eafc": {
+  "drop": "already arranged or known when said"
+ },
+ "2610a3f49ee5": {
+  "drop": "too vague to check"
+ },
+ "265265490bc7": {
+  "checked": true
+ },
+ "267ef02bb2ea": {
+  "drop": "a summary of the polls, not their forecast"
+ },
+ "26ddea7fcaf2": {
+  "drop": "The words are the blogger Dan Mitchell's on his own site, not Krystal Ball's"
+ },
+ "27bfc6cbcd6c": {
+  "topic": "society"
+ },
+ "27c1653e88fb": {
+  "drop": "too vague to check"
+ },
+ "281b291f54f9": {
+  "claim": "Democrats do better in the 2026 midterms than they did in the 2024 elections",
+  "checked": true,
+  "verdict": "right",
+  "what": "Democrats won both the House and the Senate in 2026, after losing both in 2024.",
+  "on": "2026-11-03",
+  "url": "https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226",
+  "title": "Democrats win US House and Senate, taking full control of Congress, AP News"
+ },
+ "283e3ea6d48c": {
+  "drop": "Being the province 'expected to pay' for Quebec is not a specific thing an outsider can look up"
+ },
+ "28ee76ef1baa": {
+  "drop": "the same call as another one"
+ },
+ "2912e4e6d204": {
+  "drop": "only if something else happened first"
+ },
+ "2978f8180951": {
+  "by": "2016-07-21",
+  "quote": "Republicans aren’t going to let these facts stop him from being their nominee",
+  "checked": true
+ },
+ "2a290cf8ff04": {
+  "checked": true
+ },
+ "2ae12cf2a183": {
+  "drop": "the date belongs to something else they said"
+ },
+ "2ba14518ed7b": {
+  "drop": "the same call as another one"
+ },
+ "2c02bae8be5b": {
+  "checked": true,
+  "quote": "vehicle prices will be lower than gas powered prices, perhaps much lower by 2023"
+ },
+ "2ca9b9b712a1": {
+  "quote": "essentially no shot of Trump actually winning more votes than his opponent",
+  "checked": true
+ },
+ "2d1af6044a72": {
+  "claim": "People land on Mars within about six years of December 2020",
+  "verdict": "wrong",
+  "what": "Nobody has flown to Mars. SpaceX put its Mars mission on hold in February 2026 to work on the Moon first.",
+  "on": "",
+  "url": "https://aiaa.org/2026/02/09/spacex-puts-mars-plans-on-hold-to-prioritize-nasa-moon-effort/",
+  "title": "SpaceX Puts Mars Plans on Hold to Prioritize NASA Moon Effort",
+  "checked": true,
+  "by": "2026-12-01",
+  "source": {
+   "said": "2020-12-01"
+  },
+  "bold": "bold"
+ },
+ "2d708a1603d7": {
+  "checked": true,
+  "quote": "The Trump tariffs will cause a recession in the second half of this year",
+  "source": {
+   "said": "2025-06-05",
+   "url": "https://www.businessinsider.com/elon-musk-trump-tariffs-cause-recession-2025-6",
+   "title": "Elon Musk Says Trump's Tariffs Will Cause a Recession Later This Year - Business Insider"
+  }
+ },
+ "2dcee6e47ad9": {
+  "checked": true
+ },
+ "2def788273ec": {
+  "checked": true,
+  "verdict": "wrong",
+  "what": "In April 2025 a new Nissan Leaf, one of the cheapest electric cars, still cost $29,280.",
+  "on": "",
+  "url": "https://www.topspeed.com/ev-for-the-price-base-camry/",
+  "title": "You Can Get This EV New For The Price Of A Base Camry"
+ },
+ "2f035066cfe1": {
+  "verdict": "right",
+  "what": "A cut in December 2025 took the Fed’s rate to between 3.5% and 3.75%.",
+  "on": "2025-12-10",
+  "url": "https://finance.yahoo.com/news/fed-interest-rate-history-look-192026868.html",
+  "title": "Fed’s interest rate history: The federal funds rate from 1981 to the present"
+ },
+ "2f8bb2ddb23e": {
+  "keep": true,
+  "checked": true,
+  "claim": "Donald Trump undoes 60 to 70 percent of Barack Obama's legacy in the opening couple of days of his presidency by cancelling executive orders",
+  "verdict": "wrong",
+  "what": "By 23 January 2017 Trump had signed only a few executive actions.",
+  "on": "2017-01-22",
+  "url": "https://www.politico.com/story/2017/01/trump-executive-orders-agenda-234040",
+  "title": "Trump’s executive actions leave many Day One promises unfilled - POLITICO"
+ },
+ "307e5b1290a7": {
+  "checked": true
+ },
+ "308ad37f7082": {
+  "verdict": "right",
+  "what": "The Census Bureau reported a record median household income of $59,039 for 2016.",
+  "on": "2017-09-12",
+  "url": "https://www.thinkadvisor.com/2017/09/12/u-s-household-incomes-rose-to-record-in-2016-as-poverty-fell/",
+  "title": "U.S. Household Incomes Rose to Record in 2016 as Poverty Fell",
+  "checked": true,
+  "claim": "The Census Bureau report released in 2017 shows US median household income at an all-time high",
+  "quote": "census report that will show that median household income is at an all-time high"
+ },
+ "310ce5cfe988": {
+  "drop": "the same call as another one"
+ },
+ "31eb763760bb": {
+  "drop": "already arranged or known when said"
+ },
+ "3272a45e23b3": {
+  "drop": "too vague to check"
+ },
+ "32d06188a924": {
+  "drop": "remembering what they once thought"
+ },
+ "32e42aad789d": {
+  "drop": "too vague to check"
+ },
+ "33756962694d": {
+  "claim": "US inflation comes down to the Fed’s 2% target by the third quarter of 2024",
+  "checked": true,
+  "source": {
+   "said": "2023-12-31"
+  },
+  "verdict": "close",
+  "what": "By the Fed’s own measure, inflation was 2.3% in September 2024.",
+  "on": "2024-09-30",
+  "url": "https://fred.stlouisfed.org/series/PCEPI",
+  "title": "US consumer spending prices, the measure the Fed’s target is set on"
+ },
+ "337f2ae928e7": {
+  "drop": "only if something else happened first"
+ },
+ "33c3481f43b8": {
+  "drop": "already past when said"
+ },
+ "347389155f1f": {
+  "drop": "already past when said"
+ },
+ "3492c12ac1f3": {
+  "drop": "too loose to check"
+ },
+ "35a3b38754ce": {
+  "checked": true,
+  "verdict": "right",
+  "what": "The Fed’s last rise was in July 2023.",
+  "on": "2023-07-26",
+  "url": "https://www.reuters.com/markets/us/fed-likely-hold-rates-steady-signal-couple-cuts-2024-2023-12-13/",
+  "title": "With rate hikes likely done, Fed turns to timing of cuts | Reuters"
+ },
+ "36112bf25a9a": {
+  "claim": "Amazon takes $100 billion of market value from healthcare companies within 12 months of January 2021",
+  "checked": true,
+  "verdict": "unclear"
+ },
+ "3683e9fdf65d": {
+  "drop": "about health"
+ },
+ "36d6014a2fa6": {
+  "checked": true,
+  "claim": "US home sales speed up sharply in 2024",
+  "quote": "I think 2024 is going to see a vast acceleration and home sales",
+  "certainty": "likely",
+  "source": {
+   "said": "2023-12-31"
+  }
+ },
+ "3704d3d26c2a": {
+  "drop": "someone else’s forecast or words"
+ },
+ "373c4b571535": {
+  "verdict": "right",
+  "what": "Republicans won the House, 222 to 213.",
+  "on": "2022-11-08",
+  "url": "https://www.nytimes.com/interactive/2022/11/08/us/elections/results-house.html",
+  "title": "Republicans Win: U.S. House Election Results 2022 - The New York Times"
+ },
+ "393b3c80a9ca": {
+  "drop": "'On track to lose' describes the current trajectory rather than saying it will happen, and the claim turns it into a firm causal forecast"
+ },
+ "395f6182cc1a": {
+  "checked": true,
+  "by": "2021-01-05",
+  "quote": "it’s more likely than not that the Democrats will take the Senate as well",
+  "certainty": "leaning",
+  "verdict": "right",
+  "what": "Democrats took control of the Senate when they won both of Georgia’s runoffs on 5 January 2021.",
+  "on": "2021-01-05",
+  "url": "https://news.ballotpedia.org/2021/01/08/democrats-win-control-of-u-s-senate/",
+  "title": "Democrats win control of U.S. Senate, Ballotpedia News"
+ },
+ "396b94119d1e": {
+  "drop": "already arranged or known when said"
+ },
+ "39c9dcbcb37f": {
+  "drop": "too vague to check"
+ },
+ "39e5f32b699c": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "39f15e4dca58": {
+  "claim": "Joe Biden is replaced as the Democratic candidate before the August 2024 convention",
+  "by": "2024-08-22",
+  "checked": true
+ },
+ "39fbe20b0387": {
+  "claim": "Tesla achieves full self-driving in 2023",
+  "verdict": "wrong",
+  "what": "In March 2024 the driver still had to stay ready to take over, and Tesla added “Supervised” to the name.",
+  "on": "",
+  "url": "https://electrek.co/2024/03/28/tesla-supervised-full-self-driving-language/",
+  "title": "Tesla starts using 'Supervised Full Self-Driving' language",
+  "checked": true,
+  "certainty": "likely",
+  "source": {
+   "said": "2023-05-16"
+  }
+ },
+ "3a537cc203a7": {
+  "drop": "someone else’s forecast or words"
+ },
+ "3bbb62f51d79": {
+  "by": "2016-07-28",
+  "verdict": "right",
+  "what": "Democrats nominated Hillary Clinton on 26 July 2016.",
+  "on": "2016-07-26",
+  "url": "https://www.nytimes.com/2016/07/27/us/politics/dnc-speakers-sanders-clinton.html?_r=0&emc=edit_th_20160727&nl=todaysheadlines&nlid=44650251",
+  "title": "Democrats Make Hillary Clinton a Historic Nominee"
+ },
+ "3d3c8cdd6e28": {
+  "drop": "already arranged or known when said"
+ },
+ "3d88d1774eb0": {
+  "shared": "house-2026",
+  "side": "yes",
+  "checked": true,
+  "claim": "Democrats win both houses of Congress in the 2026 midterms",
+  "verdict": "right",
+  "what": "Democrats won the House and the Senate on 3 November 2026.",
+  "on": "2026-11-03",
+  "url": "https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226",
+  "title": "Democrats win US House and Senate, taking full control of Congress | AP News"
+ },
+ "3dba3109e543": {
+  "claim": "Tesla starts producing its Optimus 3 robot in summer 2026",
+  "checked": true,
+  "by": "2026-09-22"
+ },
+ "3e073a31b5de": {
+  "claim": "Joe Biden is the Democratic nominee in 2024, and loses",
+  "checked": true,
+  "quote": "probably going to be the nominee and he is probably going to lose",
+  "shared": "biden-nominee-2024",
+  "side": "yes",
+  "verdict": "wrong",
+  "what": "Biden left the race on 21 July 2024, and Kamala Harris became the nominee.",
+  "on": "2024-08-05",
+  "url": "https://apnews.com/article/harris-democratic-presidential-nomination-eb43b6b346cc644b2d195315cb2bfb20",
+  "title": "Biden nominated in 2024: the official result"
+ },
+ "3e1b015fad47": {
+  "drop": "too vague to check"
+ },
+ "3e57b9e7a69a": {
+  "claim": "The war with Iran ends within a few weeks of 6 May 2026",
+  "verdict": "wrong",
+  "what": "A deal to end the war came on 14 June 2026, after the date given, and fighting resumed in July.",
+  "on": "",
+  "url": "https://www.aljazeera.com/news/2026/7/8/why-have-us-iran-strikes-resumed-and-what-does-it-mean-for-peace-talks",
+  "title": "Why have US-Iran strikes resumed and what does it mean for peace talks?"
+ },
+ "3e786a7e62de": {
+  "checked": true,
+  "verdict": "close",
+  "what": "Inflation peaked at 9.1% in June 2022, the highest since 1981.",
+  "on": "2022-06-30",
+  "url": "https://www.reuters.com/markets/us/gasoline-food-drive-us-consumer-prices-higher-june-2022-07-13/",
+  "title": "U.S. annual consumer inflation posts largest increase since 1981 | Reuters"
+ },
+ "3eadc31e6f17": {
+  "drop": "The sentence is conditional on Republicans taking the hard stop on Obamacare subsidies that he is advising against"
+ },
+ "3ed68270261a": {
+  "checked": true,
+  "claim": "No candidate leads by much more than three points in the polling averages of any of the seven swing states before the 2024 election",
+  "quote": "I would bet we don’t get out of that range very much",
+  "certainty": "likely",
+  "verdict": "right",
+  "what": "On election morning the averages in six of the seven states were within two points.",
+  "on": "2024-11-05",
+  "url": "https://thehill.com/homenews/campaign/4971421-election-battleground-states-tight/",
+  "title": "Here's where the battleground states stand as Election Day dawns"
+ },
+ "3f36b0d10278": {
+  "verdict": "wrong",
+  "what": "Tesla first asked California for permission to test without a driver in November 2026.",
+  "on": "",
+  "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+  "title": "Tesla kicks off regulatory push to bring robotaxi service to California"
+ },
+ "3f509c327a95": {
+  "checked": true
+ },
+ "3f5a46d3e81d": {
+  "verdict": "unclear",
+  "checked": true
+ },
+ "3f7ce6c019f6": {
+  "keep": true
+ },
+ "405f36b9880c": {
+  "drop": "too vague to check"
+ },
+ "414127f52f55": {
+  "claim": "James Talarico loses the 2026 Texas Senate race",
+  "source": {
+   "url": "https://universal.net/victor-davis-hanson-makes-some-very-specific-predictions-for-the-2026-midterms-video/",
+   "title": "Victor Davis Hanson Makes Some Very Specific Predictions for the 2026 Midterms"
+  },
+  "checked": true
+ },
+ "4252a1da86e4": {
+  "checked": true,
+  "quote": "which spent big in 2024, is going to spend even bigger in 2026",
+  "verdict": "right",
+  "what": "The industry’s main political fund had spent more by mid-October 2026 than in all of 2023 and 2024.",
+  "on": "2026-10-14",
+  "url": "https://www.dcforecasts.com/bitcoin-news/fairshake-pac-2026-midterm-spending-fec-filings/",
+  "title": "Fairshake PAC Spending Tops 2024 Before the Midterms"
+ },
+ "43462c72b13e": {
+  "checked": true
+ },
+ "43835f10f82c": {
+  "drop": "too vague to check"
+ },
+ "43f3585648d2": {
+  "checked": true,
+  "by": "2022-06-20",
+  "verdict": "close",
+  "what": "A smaller version, the Inflation Reduction Act, passed on 12 August 2022.",
+  "on": "2022-08-12",
+  "url": "https://apnews.com/article/economic-bill-house-vote-be99d8db5bd610c5b1d78bc047a03e77",
+  "title": "Congress OKs Dems' climate, health bill, a Biden triumph | AP News"
+ },
+ "4434dcca29de": {
+  "drop": "someone else’s forecast or words"
+ },
+ "4459467db765": {
+  "drop": "The gains follow from 'that landslide', which he made conditional ('if they continue')"
+ },
+ "446b2acaf8e6": {
+  "drop": "too vague to check"
+ },
+ "44e0e005ed54": {
+  "keep": true,
+  "checked": true,
+  "quote": "I think the Fed is going to have negative interest rates before the election",
+  "certainty": "likely"
+ },
+ "45134d9eb24c": {
+  "claim": "The Trump administration rolls back Obama’s EPA limits on greenhouse gas emissions",
+  "verdict": "right",
+  "what": "The EPA repealed Obama’s Clean Power Plan on 19 June 2019.",
+  "on": "2019-06-19",
+  "url": "https://epa.gov/stationary-sources-air-pollution/electric-utility-generating-units-repealing-clean-power-plan",
+  "title": "Electric Utility Generating Units: Repealing the Clean Power Plan",
+  "checked": true
+ },
+ "455ba467acaa": {
+  "checked": true
+ },
+ "455be8c19e1d": {
+  "drop": "Sarcastic column, and 'much more likely now' is a change in odds, not a call that Democrats win the House"
+ },
+ "458d5b30df0a": {
+  "checked": true,
+  "claim": "Republicans hold all the US Senate seats they are defending on 8 November 2022, including those in Pennsylvania, Ohio, Florida, North Carolina and Wisconsin"
+ },
+ "45ab8c4c6cf8": {
+  "drop": "already arranged or known when said"
+ },
+ "45baa2768b07": {
+  "by": "2024-12-31",
+  "claim": "Elon Musk loses control of Twitter or sells it in 2024",
+  "checked": true,
+  "source": {
+   "said": "2023-12-31"
+  },
+  "verdict": "wrong",
+  "what": "Musk still controlled it at the end of 2024. In March 2025 it was sold to Musk’s own AI company.",
+  "on": "2024-12-31",
+  "url": "https://us.cnn.com/2025/03/28/business/elon-musk-sells-x-to-xai/index.html",
+  "title": "Elon Musk says he sold X to his AI company"
+ },
+ "47431b28d3e7": {
+  "checked": true
+ },
+ "4780b3977482": {
+  "drop": "the same call as another one"
+ },
+ "47cc842f3d50": {
+  "drop": "already arranged or known when said"
+ },
+ "48019e730e1f": {
+  "drop": "too vague to check"
+ },
+ "48079553bfe5": {
+  "drop": "too vague to check"
+ },
+ "4858fe1b71ee": {
+  "drop": "too vague to check"
+ },
+ "487e6a29d75b": {
+  "checked": true
+ },
+ "48c7d3110d4c": {
+  "drop": "'Doing the moon simultaneously' names no specific, datable event such as a landing"
+ },
+ "48da50f74d70": {
+  "drop": "someone else’s forecast or words"
+ },
+ "490a3717bdc2": {
+  "verdict": "open"
+ },
+ "496b3f1eda5c": {
+  "verdict": "close",
+  "what": "The economy shrank at a 0.6% annual rate in the first quarter, then grew at 3.8% in the second.",
+  "on": "",
+  "url": "https://apnews.com/article/economy-gdp-spending-trump-federal-reserve-rates-97346d37c4edaa00f519e45941f75264",
+  "title": "US economy expanded at a surprising 3.8% pace in significant upgrade of second quarter growth"
+ },
+ "49f3949ede2c": {
+  "drop": "already arranged or known when said"
+ },
+ "4a46a7889703": {
+  "checked": true,
+  "quote": "we should timestamp it, is going to outperform the market",
+  "verdict": "right",
+  "what": "Boeing rose 48% over the year and the S&P 500 rose 18%.",
+  "on": "2025-10-28",
+  "url": "https://finance.yahoo.com/quote/BA/history/?period1=1730073600&period2=1761782400",
+  "title": "Boeing share price, day by day, Yahoo Finance"
+ },
+ "4aa80abfbed1": {
+  "checked": true
+ },
+ "4b69a878747c": {
+  "claim": "US oil output grows by at least a million barrels a day in 2017",
+  "checked": true,
+  "verdict": "right",
+  "what": "US crude output rose from 8.8 million barrels a day in December 2016 to 10.0 million in December 2017.",
+  "on": "2017-12-31",
+  "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRFPUS2&f=M",
+  "title": "US field production of crude oil, month by month, US Energy Information Administration"
+ },
+ "4bd0b69f2318": {
+  "source": {
+   "said": "2023-12-31"
+  },
+  "verdict": "unclear",
+  "checked": true
+ },
+ "4c1b97fc7936": {
+  "drop": "The post is by Ben Krauss, not Matthew Yglesias"
+ },
+ "4ce587f32511": {
+  "drop": "already past when said"
+ },
+ "4d9054cdad5e": {
+  "drop": "told as a story or softened, not a firm forecast"
+ },
+ "4daac9df3540": {
+  "by": "2026-09-30",
+  "claim": "The US economy is growing at 5% or 6% by fall 2026",
+  "checked": true,
+  "verdict": "close",
+  "what": "The US economy grew at an annual rate of 4.3% in the third quarter of 2026.",
+  "on": "2026-09-30",
+  "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+  "title": "Real gross domestic product, percent change from the quarter before, St. Louis Fed"
+ },
+ "4dc4a66645ca": {
+  "drop": "their stated forecast was 50-50, which takes no side"
+ },
+ "4e2f11ab7709": {
+  "verdict": "wrong",
+  "what": "In January 2020 Musk said it had got “pretty close” but was still a few months away.",
+  "on": "2019-12-31",
+  "url": "https://www.businessinsider.com/elon-musk-contradicts-2019-prediction-about-tesla-autopilot-2020-1",
+  "title": "Elon Musk Contradicts 2019 Prediction About Tesla Autopilot - Business Insider"
+ },
+ "4ef5382264cd": {
+  "verdict": "right",
+  "what": "Tesla’s 230,000 cars were 18% of all battery-electric cars sold in 2018, on the count by JATO.",
+  "on": "2018-12-31",
+  "url": "https://www.thedrive.com/tech/26605/jato-tesla-model-3-top-global-bev-sales-charts",
+  "title": "Tesla, Model 3 Top 2018 Battery Electric Vehicle Sales Charts",
+  "checked": true
+ },
+ "4fa25e2231d6": {
+  "drop": "someone else’s forecast or words"
+ },
+ "507702c626fd": {
+  "drop": "not their own words, or a copy of older ones"
+ },
+ "508c0124b7e0": {
+  "drop": "already arranged or known when said"
+ },
+ "51670867435d": {
+  "drop": "about their own list or bet"
+ },
+ "517abe633072": {
+  "checked": true,
+  "verdict": "close",
+  "what": "A cheaper Model Y went on sale on 7 October 2025, three months late.",
+  "on": "2025-10-07",
+  "url": "https://finance.yahoo.com/news/tesla-unveils-lower-cost-model-182917360.html",
+  "title": "Tesla unveils lower-cost Model Y in drive to reignite sales"
+ },
+ "51eefc5c39f4": {
+  "claim": "The United States does not reach a COVID-19 testing capacity of one million people a day in 2020",
+  "checked": true,
+  "certainty": "likely"
+ },
+ "5230f01ba2e5": {
+  "claim": "China blockades Taiwan by June 2025",
+  "quote": "Xi Jinping is going to find a pretext to now blockade the island",
+  "checked": true
+ },
+ "526ffca0b8ea": {
+  "drop": "only if something else happened first"
+ },
+ "52b08e036d9c": {
+  "drop": "a conditional"
+ },
+ "536a025e82ac": {
+  "keep": true,
+  "checked": true
+ },
+ "537b118bff74": {
+  "drop": "the same call as another one"
+ },
+ "53c48fb20a94": {
+  "quote": "do not believe this will be an independent company by the end of 2022",
+  "checked": true
+ },
+ "53f3a268459c": {
+  "checked": true
+ },
+ "542f6e997ce9": {
+  "keep": true,
+  "source": {
+   "said": "2023-05-01"
+  },
+  "claim": "The Democratic Party holds no primary debates for the 2024 presidential election",
+  "checked": true,
+  "verdict": "right",
+  "what": "The party held none. Two of its candidates debated without it, in New Hampshire on 8 January 2024.",
+  "on": "2024-08-12",
+  "url": "https://2024election.procon.org/debate-calendar/",
+  "title": "Debate Calendar"
+ },
+ "54c104cd39fc": {
+  "drop": "looking back at the year before, not ahead"
+ },
+ "55179329f9b8": {
+  "verdict": "right",
+  "what": "Electronic Arts agreed in September 2025 to be taken private for $55 billion, the largest such deal ever.",
+  "on": "2025-09-29",
+  "url": "https://apnews.com/article/ea-electronic-arts-video-game-silver-lake-pif-d17dc7dd3412a990d2c0a6758aaa6900",
+  "title": "EA to be acquired for $52.5 billion in largest buyout ever of a public company taken private | AP News",
+  "checked": true
+ },
+ "552680da3f90": {
+  "drop": "too vague to check"
+ },
+ "552b3d13a6a6": {
+  "checked": true,
+  "quote": "Warner Brothers Discovery probably gets an activist investor in the next 90 days",
+  "source": {
+   "said": "2023-12-31"
+  },
+  "verdict": "wrong",
+  "what": "No activist investor had appeared by then. One did in 2025.",
+  "on": "2024-04-03",
+  "url": "https://variety.com/2025/biz/news/warner-bros-discovery-anton-levy-activist-investor-1236353076/",
+  "title": "Warner Bros. Discovery Board Adds Anton Levy After Activist Pressure"
+ },
+ "556affbd3a14": {
+  "verdict": "close",
+  "what": "Yellen left in February 2018, but Fischer had already left in October 2017.",
+  "on": "2018-02-03",
+  "url": "https://www.brookings.edu/articles/whats-next-for-central-bank-turnover-after-jay-powells-nomination-bill-dudleys-retirement/",
+  "title": "Janet Yellen and Bill Dudley are leaving the Fed. Who’ll be next to go?",
+  "checked": true
+ },
+ "561e9d29debf": {
+  "checked": true
+ },
+ "572180c2dee8": {
+  "claim": "A person can fall asleep in a Tesla and wake up at their destination by the end of 2020",
+  "checked": true,
+  "quote": "wake up at their destination? Probably towards the end of next year",
+  "certainty": "likely"
+ },
+ "573e668127d5": {
+  "drop": "too vague to check"
+ },
+ "574e9229310b": {
+  "source": {
+   "said": "2021-12-22"
+  },
+  "verdict": "close",
+  "what": "Biden did run, from April 2023, and left the race on 21 July 2024.",
+  "on": "2024-07-21",
+  "url": "https://www.reuters.com/world/us/biden-81-pulls-out-presidential-race-2024-07-21/",
+  "title": "Biden ends failing reelection campaign, backs Harris as nominee | Reuters",
+  "checked": true
+ },
+ "57631191657f": {
+  "drop": "too loose to be checked: “narrow” has no number"
+ },
+ "5810b8162326": {
+  "checked": true
+ },
+ "58491ef12bdb": {
+  "drop": "someone else’s forecast or words"
+ },
+ "58f5b7b726f6": {
+  "drop": "too vague to check"
+ },
+ "591be54a193f": {
+  "drop": "The landslide is conditional ('these five, if they continue'), and the unconditional headline is not shown to be his words"
+ },
+ "59ddc5bdc365": {
+  "drop": "the same call as another one"
+ },
+ "5a0c1664b692": {
+  "drop": "only if something else happened first"
+ },
+ "5a106205e099": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "5a24ee78419f": {
+  "drop": "already arranged or known when said"
+ },
+ "5a6bbfa2bc76": {
+  "drop": "too vague to check"
+ },
+ "5b06d72c33ab": {
+  "checked": true
+ },
+ "5b54e5f0e3eb": {
+  "checked": true
+ },
+ "5be3f3b35843": {
+  "drop": "only if something else happened first"
+ },
+ "5cd35bd9b21c": {
+  "verdict": "right",
+  "what": "The Senate voted on 14 January 2026 and blocked the resolution, 51 to 50.",
+  "on": "2026-01-14",
+  "url": "https://www.reuters.com/world/us/us-senate-blocks-effort-rein-trumps-venezuela-war-powers-2026-01-14/",
+  "title": "US Senate narrowly blocks effort to rein in Trump's Venezuela war powers | Reuters"
+ },
+ "5d125f59531d": {
+  "claim": "SpaceX’s annual recurring revenue exceeds $500 billion in December 2027",
+  "checked": true,
+  "quote": "annual recurring revenue in December of next year will exceed 500 billion",
+  "certainty": "likely"
+ },
+ "5d74222a9c34": {
+  "drop": "about health"
+ },
+ "5f404b3693a6": {
+  "verdict": "wrong",
+  "what": "FedEx was still its own listed company in 2022.",
+  "on": "2021-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017022012762/fdx-20220531.htm",
+  "title": "FedEx annual report for the year to 31 May 2022"
+ },
+ "5fe015ecea0f": {
+  "drop": "already arranged or known when said"
+ },
+ "6055dee4471c": {
+  "quote": "extremely unlikely that the American Rescue Plan will cut child poverty by 56%",
+  "verdict": "right",
+  "what": "Child poverty fell by 46% in 2021, from 9.7% to 5.2%, on the Census Bureau’s supplemental measure.",
+  "on": "2021-12-31",
+  "url": "https://www.census.gov/library/stories/2022/09/record-drop-in-child-poverty.html",
+  "title": "Expansions to Child Tax Credit Contributed to 46% Decline in Child Poverty Since 2020"
+ },
+ "60592abd7984": {
+  "drop": "too vague to check"
+ },
+ "6074d38de8f6": {
+  "claim": "Restoration Hardware reaches $1,000 a share and Sonos $40 in 2021"
+ },
+ "61ac2440df59": {
+  "checked": true,
+  "source": {
+   "said": "2023-12-27"
+  }
+ },
+ "625c78c9a70e": {
+  "drop": "the same call as another one"
+ },
+ "62e00e80edeb": {
+  "verdict": "wrong",
+  "what": "In February 2023 Tesla recalled 362,758 cars because their self-driving software could cause crashes.",
+  "on": "",
+  "url": "https://www.npr.org/2023/02/16/1157521492/tesla-full-self-driving-recall-fsd",
+  "title": "Tesla recalls nearly 363,000 cars with 'Full Self-Driving' to fix flaws in behavior",
+  "checked": true,
+  "quote": "I would be shocked if we do not achieve full self-driving safer than human"
+ },
+ "6361cfced9d6": {
+  "drop": "The only forecast shown is the headline, borrowed from another writer's op-ed title, and 'on track' is not 'will'"
+ },
+ "63c01bd8a756": {
+  "drop": "someone else’s forecast or words"
+ },
+ "6414f95a59fc": {
+  "drop": "He presents it as a scenario and says he does not feel confident it will happen"
+ },
+ "6591c48d27bb": {
+  "drop": "already arranged or known when said"
+ },
+ "65f966b063de": {
+  "checked": true
+ },
+ "665c97c9de3c": {
+  "checked": true
+ },
+ "666c001704b9": {
+  "shared": "recession-2025",
+  "side": "yes",
+  "checked": true
+ },
+ "67bd372b0895": {
+  "drop": "too vague to check"
+ },
+ "689693cc8535": {
+  "checked": true,
+  "verdict": "close",
+  "what": "Amazon got there in time, on 4 September 2018, a month after Apple.",
+  "on": "2018-09-04",
+  "url": "https://apnews.com/article/843d5078ee3549459c589f2a21e04143",
+  "title": "Amazon is 2nd US company to reach $1 trillion market value | AP News"
+ },
+ "68bfb7a7e867": {
+  "drop": "too vague to check"
+ },
+ "68ce3ff3a56d": {
+  "drop": "the same call as another one"
+ },
+ "68dd8238ca49": {
+  "drop": "about the year before, not the one ahead"
+ },
+ "6906d4aa4755": {
+  "verdict": "right",
+  "what": "The Republicans won the House in 2022, by a small margin.",
+  "on": "2022-11-08",
+  "url": "https://www.reuters.com/world/us/republicans-one-seat-away-winning-house-us-midterm-vote-2022-11-16/",
+  "title": "Republicans win U.S. House majority, setting stage for divided government | Reuters",
+  "checked": true
+ },
+ "6912b18f0bd9": {
+  "drop": "the same call as another one"
+ },
+ "6a472b96e0e7": {
+  "verdict": "wrong",
+  "what": "The coalition broke up on 6 November 2024, when Olaf Scholz dismissed the finance minister.",
+  "on": "2024-11-06",
+  "url": "https://www.npr.org/2024/11/06/nx-s1-5181991/germany-government-coalition-collapse",
+  "title": "Germany's coalition government collapses as Chancellor Scholz fires his finance chief : NPR"
+ },
+ "6aa1653798c2": {
+  "checked": true,
+  "source": {
+   "said": "2017-01-13"
+  }
+ },
+ "6aaf8c713690": {
+  "checked": true
+ },
+ "6b27fb03b021": {
+  "checked": true,
+  "claim": "By December 2030, 70 to 80% of new cars are electric and almost all are autonomous",
+  "by": "2030-12-01",
+  "quote": "maybe 70-80% of cars, and almost all (new) cars will be autonomous",
+  "source": {
+   "said": "2020-12-01"
+  }
+ },
+ "6b5a2b6fd3c4": {
+  "by": "2024-07-18",
+  "checked": true
+ },
+ "6b78f8f403a2": {
+  "quote": "That is probably next month",
+  "checked": true,
+  "source": {
+   "said": "2019-01-30"
+  }
+ },
+ "6baf907fcab1": {
+  "drop": "conditional on the health of the person it is about"
+ },
+ "6c53ac5277d6": {
+  "claim": "Tesla reaches high-volume production of its Optimus 3 robot around summer 2027",
+  "checked": true,
+  "by": "2027-09-22"
+ },
+ "6c55da92a569": {
+  "drop": "only if something else happened first"
+ },
+ "6c8686df8eb5": {
+  "drop": "too vague to check"
+ },
+ "6ce5f13b7b4b": {
+  "claim": "Kamala Harris becomes the Democratic nominee for president in 2024",
+  "checked": true
+ },
+ "6d0bf5b329df": {
+  "drop": "already arranged or known when said"
+ },
+ "6df74001244e": {
+  "claim": "Republicans keep the Senate in 2018",
+  "checked": true,
+  "quote": "Republicans with about an 80% chance, four and five, to pick up the Senate"
+ },
+ "6ea67ff346b1": {
+  "drop": "someone else’s forecast or words"
+ },
+ "6f9488368756": {
+  "keep": true,
+  "checked": true
+ },
+ "6fa2ea8a182b": {
+  "by": "2020-04-22",
+  "claim": "Within a year of April 2019, more than a million Teslas have full self-driving",
+  "checked": true,
+  "quote": "A year from now, we’ll have over a million cars with full self-driving"
+ },
+ "71d1c49741d2": {
+  "drop": "already arranged or known when said"
+ },
+ "72049a9cd858": {
+  "checked": true
+ },
+ "7247109a4a44": {
+  "claim": "Abdul El-Sayed loses the 2026 Michigan Senate race",
+  "checked": true
+ },
+ "7251bd58718e": {
+  "drop": "already arranged or known when said"
+ },
+ "725e63b4b6f5": {
+  "drop": "set no limit"
+ },
+ "72fec86454a9": {
+  "drop": "The only quote is the newspaper headline, and no body text shows him predicting it"
+ },
+ "738c86dbcbe0": {
+  "checked": true
+ },
+ "7425223117d0": {
+  "keep": true,
+  "checked": true,
+  "by": "2028-12-21"
+ },
+ "7437eb8d2a17": {
+  "drop": "someone else’s forecast or words"
+ },
+ "749434511fbf": {
+  "drop": "someone else’s forecast or words"
+ },
+ "74f6b946d2c9": {
+  "keep": true,
+  "source": {
+   "said": "2026-11-08"
+  },
+  "checked": true
+ },
+ "75c202486efd": {
+  "verdict": "open",
+  "checked": true,
+  "quote": "go up tenfold in one year, which is what I believe we will see",
+  "certainty": "likely"
+ },
+ "76e325810b9d": {
+  "drop": "too vague to check"
+ },
+ "76eae96398ce": {
+  "checked": true,
+  "verdict": "close",
+  "what": "January 2021 was the deadliest month so far, but cases and hospital admissions were falling by its end.",
+  "on": "2021-01-31",
+  "url": "https://apnews.com/article/coronavirus-us-deadliest-month-8cd0576f98d12158985d072496b8808e",
+  "title": "Pandemic's deadliest month in US ends with signs of progress | AP News"
+ },
+ "7776538a639d": {
+  "drop": "they are telling what they thought at an earlier time"
+ },
+ "778980f6bc4c": {
+  "drop": "someone else’s forecast or words"
+ },
+ "779143c8126f": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "77a75a18ce82": {
+  "checked": true
+ },
+ "77c5e71083a6": {
+  "checked": true
+ },
+ "77fc0fd3d303": {
+  "drop": "someone else’s forecast or words"
+ },
+ "78139ac6eec2": {
+  "drop": "the same call as another one"
+ },
+ "7818626d2c54": {
+  "drop": "already arranged or known when said"
+ },
+ "790fd10651de": {
+  "drop": "The stored quote is not in the passage, which is an unrelated blog, and the linked page could not be opened to check it"
+ },
+ "793f1ef63113": {
+  "checked": true
+ },
+ "79f9a0fc0bde": {
+  "drop": "too loose to check"
+ },
+ "7a155632f78a": {
+  "checked": true
+ },
+ "7a251da356ad": {
+  "drop": "He reports what 'the smart money' expects about Cornyn rather than stating his own forecast"
+ },
+ "7a454434c8ac": {
+  "drop": "already arranged or known when said"
+ },
+ "7a83e01d054f": {
+  "drop": "She is explaining, from a poll, how already-cast early votes and election-day votes differ, which is background rather than a distinct checkable forecast"
+ },
+ "7b1f9c1a8965": {
+  "drop": "the same call as another one"
+ },
+ "7c3b72996cd7": {
+  "drop": "someone else’s forecast or words"
+ },
+ "7c597f6a044e": {
+  "topic": "world"
+ },
+ "7d2021084fb9": {
+  "drop": "already arranged or known when said"
+ },
+ "7d2872fe4c4e": {
+  "keep": true,
+  "checked": true
+ },
+ "7e60364495a7": {
+  "drop": "set no date"
+ },
+ "7e98ed9bb732": {
+  "quote": "I don’t think there is going to be one whisper of a fight",
+  "verdict": "right",
+  "what": "Nobody ran against Kamala Harris for the nomination.",
+  "on": "2024-07-31",
+  "url": "https://www.nbcnews.com/politics/2024-election/harris-officially-no-challengers-democratic-nomination-rcna164267",
+  "title": "Harris officially has no challengers for Democratic nomination",
+  "checked": true
+ },
+ "7eb0a6d65fde": {
+  "drop": "too vague to check"
+ },
+ "7f307225d991": {
+  "by": "2026-12-31",
+  "claim": "The Federal Reserve raises its monthly Treasury purchases above $40 billion and buys longer maturities in 2026",
+  "checked": true,
+  "verdict": "open"
+ },
+ "801f1ebbea9c": {
+  "drop": "already arranged or known when said"
+ },
+ "805d44cd8876": {
+  "drop": "already arranged or known when said"
+ },
+ "80c13af092c7": {
+  "drop": "already arranged or known when said"
+ },
+ "8112ccaee46f": {
+  "drop": "already arranged or known when said"
+ },
+ "81729b4685d2": {
+  "drop": "someone else’s forecast or words"
+ },
+ "822bb3fc2a99": {
+  "by": "2023-01-31",
+  "claim": "Kevin McCarthy becomes Speaker of the House after the 2022 midterms",
+  "checked": true
+ },
+ "825be879412b": {
+  "keep": true,
+  "checked": true
+ },
+ "82790cb22491": {
+  "checked": true
+ },
+ "843a0278c76b": {
+  "claim": "The United Arab Emirates does not restore its shut-in crude oil production in 2026",
+  "checked": true
+ },
+ "847736c81d93": {
+  "drop": "too vague to check"
+ },
+ "8522355661b5": {
+  "checked": true,
+  "claim": "US government interest on the national debt passes $2 trillion a year by the end of 2027",
+  "quote": "next year it's gonna pass Social Security when we're spending more than $2 trillion",
+  "verdict": "open"
+ },
+ "86594f49a3bd": {
+  "drop": "too vague to check"
+ },
+ "86bff7b0c6b8": {
+  "keep": true,
+  "checked": true
+ },
+ "86c970275246": {
+  "claim": "Impeachment does not remove Donald Trump from office before the 2020 election",
+  "checked": true
+ },
+ "86d266cefc1f": {
+  "drop": "already arranged or known when said"
+ },
+ "870ee8324d95": {
+  "drop": "already arranged or known when said"
+ },
+ "875c6f83bb6e": {
+  "checked": true
+ },
+ "87b6d0712dca": {
+  "by": "2020-08-20",
+  "checked": true
+ },
+ "88c2214118c3": {
+  "checked": true,
+  "quote": "I think the outcome is going to be a Biden win",
+  "verdict": "right",
+  "what": "Joe Biden won 306 electoral votes to Donald Trump’s 232.",
+  "on": "2020-11-03",
+  "url": "https://www.archives.gov/electoral-college/2020",
+  "title": "2020 election: the official result"
+ },
+ "88fa81024418": {
+  "drop": "too vague to check"
+ },
+ "8995e4af5a1e": {
+  "drop": "'Incredibly difficult for Democrats to win' describes difficulty rather than calling the result",
+  "dropped": "called it very hard, did not predict the loss"
+ },
+ "89b466ad5db4": {
+  "drop": "someone else’s forecast or words"
+ },
+ "8acce98dd3cc": {
+  "drop": "the transcript is garbled at this point"
+ },
+ "8bf0fedae57d": {
+  "checked": true,
+  "claim": "The US government bails out the AI industry in 2026",
+  "verdict": "open"
+ },
+ "8d494da42800": {
+  "drop": "someone else’s forecast or words"
+ },
+ "8d59b1c772d3": {
+  "drop": "a translation, not their own words"
+ },
+ "8d85f0009b87": {
+  "drop": "someone else’s forecast or words"
+ },
+ "8df18b7060a3": {
+  "drop": "'Hopefully this year we should' states a hope rather than a call"
+ },
+ "8e1bb5224695": {
+  "drop": "already arranged or known when said"
+ },
+ "8e5d5fbcc2cb": {
+  "drop": "already arranged or known when said"
+ },
+ "8e9939a4143e": {
+  "verdict": "right",
+  "what": "Household electricity prices rose 3.6% between December 2025 and November 2026.",
+  "on": "2026-11-30",
+  "url": "https://fred.stlouisfed.org/series/CUSR0000SEHF01",
+  "title": "Electricity in US city average, consumer price index, FRED"
+ },
+ "8ede939bd582": {
+  "claim": "Republicans have at least a two-vote majority in the Senate after the 2018 midterms",
+  "checked": true,
+  "source": {
+   "said": "2018-11-01"
+  },
+  "verdict": "right",
+  "what": "Republicans won a 53 to 47 majority.",
+  "on": "2018-11-06",
+  "url": "https://ballotpedia.org/2018_election_analysis:_Control_of_the_U.S._Senate",
+  "title": "2018 election analysis: Control of the U.S. Senate"
+ },
+ "8f6cd136f5ae": {
+  "claim": "For most of the world’s population, mass vaccination does not begin before 2022",
+  "quote": "For most of the world’s population, mass vaccination cannot begin until 2022",
+  "checked": true,
+  "verdict": "wrong",
+  "what": "By early December 2021, 55% of the world’s population had received at least one dose.",
+  "on": "2021-12-03",
+  "url": "https://medicalxpress.com/news/2021-12-world-fastest-vaccination-campaign.pdf",
+  "title": "World's fastest vaccination campaign in numbers, AFP"
+ },
+ "905ae2d2ea4b": {
+  "checked": true
+ },
+ "9114286a3000": {
+  "drop": "set no limit"
+ },
+ "92a8ee64253e": {
+  "checked": true
+ },
+ "92ec6e917b5e": {
+  "drop": "too vague to check"
+ },
+ "9314e967b317": {
+  "drop": "already arranged or known when said"
+ },
+ "936f7d01c794": {
+  "checked": true,
+  "by": "2020-08-24"
+ },
+ "93ea29534829": {
+  "verdict": "wrong",
+  "what": "In February 2018 Tesla had still not made its promised self-driving trip across the United States.",
+  "on": "",
+  "url": "https://techcrunch.com/2018/02/07/elon-musk-expects-to-do-coast-to-coast-autonomous-tesla-drive-in-3-to-6-months/",
+  "title": "Elon Musk expects to do coast-to-coast autonomous Tesla drive in 3 to 6 months",
+  "checked": true,
+  "claim": "Tesla cars have complete autonomy within about two years of December 2015",
+  "by": "2017-12-21",
+  "source": {
+   "said": "2015-12-21"
+  }
+ },
+ "94a03f59f13c": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "94d73eabc570": {
+  "drop": "The only words about the forecast are a third-person photo caption ('Ark forecasts'), not shown to be hers"
+ },
+ "94e273e5df58": {
+  "claim": "AI succeeds at no more than four of the ten tasks on Gary Marcus’s list by the end of 2025",
+  "checked": true,
+  "verdict": "right",
+  "what": "By the end of 2025 no AI system had solved more than four of them.",
+  "on": "2025-12-31",
+  "url": "https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions",
+  "title": "2025 in AI predictions — LessWrong"
+ },
+ "95022bf06fd7": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "956b35f8d5a5": {
+  "drop": "too vague to check"
+ },
+ "95cd9739520a": {
+  "claim": "The price of gold rises in 2017",
+  "quote": "We are going to have another big run next year",
+  "checked": true
+ },
+ "96458cbf3e8b": {
+  "keep": true,
+  "checked": true
+ },
+ "965f86635fee": {
+  "verdict": "wrong",
+  "what": "Sales rose about tenfold, from 2.3 million in 2019 to 23.7 million in 2025.",
+  "on": "",
+  "url": "https://www.globalfleet.com/en/fleet-strategy/global/analysis/tracking-transformation-2019-2025-global-auto-sales-regional-shifts-and-ev-growth",
+  "title": "Tracking the Transformation 2019-2025: Global Auto Sales, Regional Shifts, and EV Growth"
+ },
+ "96abe3c4252e": {
+  "drop": "already arranged or known when said"
+ },
+ "96b98240d2bc": {
+  "drop": "the same call as another one"
+ },
+ "978a8aea26e0": {
+  "claim": "Oil goes above $200 a barrel in 2022"
+ },
+ "97a2a2853051": {
+  "drop": "too loose to check"
+ },
+ "97d17d0d1564": {
+  "drop": "the same call as another one"
+ },
+ "98235bcbd5ee": {
+  "drop": "too vague to check"
+ },
+ "9892f4675a57": {
+  "claim": "Tesla’s full self-driving is safe to use by the end of 2019",
+  "source": {
+   "said": "2019-01-30"
+  },
+  "verdict": "wrong",
+  "what": "In January 2020 Musk said it had only got “pretty close” in 2019.",
+  "on": "2019-12-31",
+  "url": "https://www.businessinsider.com/elon-musk-contradicts-2019-prediction-about-tesla-autopilot-2020-1",
+  "title": "Elon Musk Contradicts 2019 Prediction About Tesla Autopilot - Business Insider",
+  "checked": true
+ },
+ "99588b009e20": {
+  "claim": "Republicans gain seats in the Senate in 2020",
+  "checked": true
+ },
+ "9a3549145766": {
+  "drop": "the same call as another one"
+ },
+ "9af96a6670b4": {
+  "claim": "Epic Games has the biggest or most successful stock market debut of 2022",
+  "checked": true,
+  "quote": "Epic, which I think will probably be the biggest or most successful IPO"
+ },
+ "9b37b8eeb6ed": {
+  "claim": "Tesla gives its self-driving test version to a wider group of drivers in about two weeks",
+  "source": {
+   "said": "2020-11-28"
+  },
+  "checked": true
+ },
+ "9c13323c36db": {
+  "keep": true,
+  "checked": true,
+  "verdict": "wrong",
+  "what": "The first names came in November 2020, after the election.",
+  "on": "2020-11-16",
+  "url": "https://apnews.com/article/biden-white-house-team-campaign-vets-8bfb129811d0c88b70bd2c128de9e3e4",
+  "title": "Biden filling out top White House team with campaign vets | AP News"
+ },
+ "9c55a1d1cf2f": {
+  "checked": true
+ },
+ "9c62f21a0e72": {
+  "drop": "already arranged or known when said"
+ },
+ "9d0f73cb03d6": {
+  "drop": "the same call as another one"
+ },
+ "9d30ed3d80a9": {
+  "drop": "The post is bylined Eli McKown-Dawson, not Nate Silver"
+ },
+ "9d452f382d81": {
+  "keep": true,
+  "checked": true
+ },
+ "9d98d0f5a8cf": {
+  "drop": "set no limit"
+ },
+ "9da78b3a100f": {
+  "keep": true,
+  "checked": true,
+  "verdict": "unclear"
+ },
+ "9e5a0a6daa0c": {
+  "claim": "Republicans win the 2022 midterms in a red wave",
+  "verdict": "wrong",
+  "what": "Republicans won the House by only 222 to 213 and did not win the Senate.",
+  "on": "2022-11-08",
+  "url": "https://www.cookpolitical.com/analysis/house/house-overview/22-things-we-learned-2022-house-edition-11-17",
+  "title": "22 Things We Learned in 2022: House Edition"
+ },
+ "9e7130edd642": {
+  "drop": "conditional: said “as long as” both candidates were still there on election day"
+ },
+ "9ea84067183b": {
+  "checked": true,
+  "verdict": "close",
+  "what": "83% of Black voters chose Harris, by Pew’s count.",
+  "on": "2024-11-05",
+  "url": "https://www.pewresearch.org/politics/2025/06/26/voting-patterns-in-the-2024-election/",
+  "title": "How voting patterns changed in the 2024 election: A detailed analysis | Pew Research Center"
+ },
+ "9f18d5d5c67f": {
+  "verdict": "wrong",
+  "what": "The US announced its first escorts of ships through the strait in May 2026.",
+  "on": "2026-05-05",
+  "url": "https://www.defenseone.com/threats/2026/05/us-escort-ships-through-hormuz-gift-world-hegseth-says/413334/",
+  "title": "US escort of ships through Hormuz is a ‘gift to the world,’ Hegseth says",
+  "checked": true
+ },
+ "9f23b499d443": {
+  "drop": "too vague to check"
+ },
+ "a0e217e3e84e": {
+  "drop": "too vague to check"
+ },
+ "a18d79e1b7de": {
+  "topic": "world",
+  "verdict": "right",
+  "what": "The new government was sworn in on 2 July 2024.",
+  "on": "2023-12-31",
+  "url": "https://www.bbc.co.uk/news/articles/cd1r0xvn0z5o",
+  "title": "Dutch government finally sworn in after Wilders election win - BBC News",
+  "checked": true
+ },
+ "a1ce29a8981d": {
+  "drop": "someone else’s forecast or words"
+ },
+ "a20549951aba": {
+  "drop": "the same call as another one"
+ },
+ "a26657998cd7": {
+  "checked": true,
+  "source": {
+   "said": "2024-07-30"
+  }
+ },
+ "a291a455088e": {
+  "drop": "too vague to check"
+ },
+ "a3863b9b595e": {
+  "drop": "too vague to check"
+ },
+ "a390c7700f39": {
+  "claim": "Donald Trump and the Republicans lose the 2024 presidential election",
+  "checked": true
+ },
+ "a3aefdd83db9": {
+  "by": "2016-07-21",
+  "quote": "I still don’t believe Trump will win the Republican primary",
+  "checked": true
+ },
+ "a3e55f938e99": {
+  "drop": "too loose to be checked"
+ },
+ "a448a7dee589": {
+  "claim": "US aid to Israel ends by 2027"
+ },
+ "a44c3159a0ea": {
+  "drop": "someone else’s forecast or words"
+ },
+ "a47c266988db": {
+  "drop": "too vague to check"
+ },
+ "a51137a8e82c": {
+  "keep": true,
+  "verdict": "right",
+  "what": "By then three vaccines were in use and a fourth, AstraZeneca’s, was being made in the country.",
+  "on": "2021-04-01",
+  "url": "https://www.cbsnews.com/news/covid-vaccine-astrazeneca-60-million-doses/",
+  "title": "U.S. aims to share up to 60 million AstraZeneca vaccine doses with other countries after FDA review"
+ },
+ "a5198e2e5525": {
+  "drop": "only if something else happened first"
+ },
+ "a5ddd520ea31": {
+  "verdict": "wrong",
+  "what": "US crude closed at $65.57 a barrel on 1 December 2021.",
+  "on": "2021-12-01",
+  "url": "https://www.cnbc.com/2021/12/01/oil-markets-opec-meeting-omicron-covid-variant.html",
+  "title": "Oil turns lower as Covid variant is confirmed in the U.S.",
+  "checked": true
+ },
+ "a6d39274941a": {
+  "drop": "too vague to check"
+ },
+ "a6f4d89740cf": {
+  "drop": "too vague to check"
+ },
+ "a7262d5672d1": {
+  "checked": true,
+  "quote": "is he going to win re-election? Yeah, probably",
+  "certainty": "likely"
+ },
+ "a750c482cd4b": {
+  "drop": "only if something else happened first",
+  "again": {
+   "shared": "house-2018",
+   "side": "yes"
+  }
+ },
+ "a76256801b0c": {
+  "drop": "too vague to check"
+ },
+ "a7658027f6f2": {
+  "drop": "the same call as another one"
+ },
+ "a7822594981d": {
+  "drop": "too vague to check"
+ },
+ "a8065150b698": {
+  "drop": "too loose to check",
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election_in_Georgia",
+    "title": "2024 United States presidential election in Georgia"
+   }
+  }
+ },
+ "a8d171531bde": {
+  "drop": "too vague to check"
+ },
+ "a8d5a4177970": {
+  "keep": true,
+  "checked": true,
+  "quote": "I bet Elon Musk $100,000 that we wouldn’t have AGI by 2029",
+  "source": {
+   "said": "2022-06-11",
+   "url": "https://garymarcus.substack.com/p/does-ai-really-need-a-paradigm-shift",
+   "title": "Does AI really need a paradigm shift? - by Gary Marcus"
+  }
+ },
+ "a8e11dbdb4f1": {
+  "drop": "already arranged or known when said"
+ },
+ "a9288b2039cc": {
+  "checked": true
+ },
+ "a9bd37cb8f6f": {
+  "verdict": "open",
+  "checked": true
+ },
+ "aac0f4e77275": {
+  "drop": "the same call as another one"
+ },
+ "ab2ef67cff6b": {
+  "checked": true,
+  "source": {
+   "url": "https://universal.net/victor-davis-hanson-makes-some-very-specific-predictions-for-the-2026-midterms-video/",
+   "title": "Victor Davis Hanson Makes Some Very Specific Predictions for the 2026 Midterms"
+  }
+ },
+ "ac8622367e77": {
+  "drop": "about health"
+ },
+ "ace86e6ef5b1": {
+  "drop": "the same call as another one"
+ },
+ "ad0035c308e7": {
+  "keep": true
+ },
+ "ad1991dbe96d": {
+  "drop": "someone else’s forecast or words"
+ },
+ "ad77c8c12ac0": {
+  "checked": true
+ },
+ "adcf8ff2810e": {
+  "drop": "already arranged or known when said"
+ },
+ "adf1d4d520ba": {
+  "drop": "only if something else happened first"
+ },
+ "aedb87a460ef": {
+  "drop": "a hope, not a forecast"
+ },
+ "afff403f1d23": {
+  "drop": "already arranged or known when said"
+ },
+ "b155ad92df19": {
+  "drop": "too vague to check"
+ },
+ "b1b5a20a33bd": {
+  "claim": "World economic growth reaches 7% to 8% a year within five years of November 2026",
+  "checked": true
+ },
+ "b23586659491": {
+  "drop": "already arranged or known when said"
+ },
+ "b267e1303599": {
+  "drop": "The only words about rate cuts are the reporter's ('the latter'), so there is no quote of hers for the claim"
+ },
+ "b2d45954be9d": {
+  "claim": "The first candidates announce 2028 presidential bids by early 2027"
+ },
+ "b2d95144d480": {
+  "verdict": "right",
+  "what": "Tesla made $312 million in the third quarter and $139 million in the fourth, with positive cash flow in both.",
+  "on": "2018-12-31",
+  "url": "https://www.theverge.com/2019/1/30/18203886/tesla-earnings-q1-revenue-profit-record-model-3",
+  "title": "Tesla posts back-to-back profits for the first time"
+ },
+ "b310a95f728b": {
+  "checked": true,
+  "quote": "2025 the most valuable company in the world will be a recently spun-off AWS",
+  "source": {
+   "said": "2020-05-05"
+  }
+ },
+ "b3f4855d9029": {
+  "keep": true,
+  "checked": true,
+  "quote": "2 to 1 favorite",
+  "certainty": "leaning"
+ },
+ "b401f3d6de78": {
+  "checked": true,
+  "claim": "Senate Democrats raise the US debt ceiling on a 50-vote reconciliation bill without Republican votes in the weeks after 6 October 2021",
+  "quote": "Senate Democrats pass a debt-ceiling increase on a 50-vote (plus Vice President) reconciliation bill",
+  "by": "2021-11-30",
+  "verdict": "close",
+  "what": "The Senate raised it on 7 October 2021 on a party-line vote, but not through a reconciliation bill.",
+  "on": "2021-10-07",
+  "url": "https://apnews.com/article/joe-biden-business-congress-janet-yellen-economy-eac6d204b6ba604fba577b581e9c3147",
+  "title": "House sends debt limit hike to Biden, staving off default | AP News"
+ },
+ "b40441825592": {
+  "drop": "too vague to check"
+ },
+ "b4047eb79433": {
+  "drop": "too vague to check",
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sirte_(2016)",
+    "title": "Battle of Sirte (2016)"
+   }
+  }
+ },
+ "b42e045c7138": {
+  "drop": "the same call as another one"
+ },
+ "b4406d88f509": {
+  "drop": "too vague to check"
+ },
+ "b46066982bc5": {
+  "verdict": "right",
+  "what": "Joe Biden won the 2020 election.",
+  "on": "2020-11-03",
+  "url": "https://www.archives.gov/electoral-college/2020",
+  "title": "2020 election: the official result"
+ },
+ "b46db3b1c8fe": {
+  "drop": "already arranged or known when said"
+ },
+ "b49c0c62122c": {
+  "claim": "Tesla’s stock falls below $100 within 12 months of May 2019, and the company is probably acquired"
+ },
+ "b4b49bbc4346": {
+  "drop": "already arranged or known when said"
+ },
+ "b5aeed9ae81f": {
+  "checked": true,
+  "claim": "AI is smarter than any human by the end of 2027",
+  "quote": "any human by the end of this year, or no later than next year",
+  "certainty": "likely",
+  "by": "2027-12-31"
+ },
+ "b61f6ab7ada1": {
+  "verdict": "close",
+  "what": "On 29 October 2020 officials marked nearly 400 miles, most of it replacing smaller barriers.",
+  "on": "2020-10-29",
+  "url": "https://apnews.com/article/sports-joe-biden-elections-environment-and-nature-health-07406460e33303726fa9bed9594c21ff",
+  "title": "Trump officials tout progress on border wall before election | AP News"
+ },
+ "b6da8dd440e2": {
+  "drop": "only if something else happened first"
+ },
+ "b803d268007c": {
+  "drop": "too vague to check"
+ },
+ "b81012bfebf6": {
+  "drop": "too vague to check"
+ },
+ "b870f22aae31": {
+  "verdict": "wrong",
+  "what": "By the end of 2025 Tesla was testing cars with nobody on board in one city, Austin.",
+  "on": "",
+  "url": "https://techcrunch.com/2025/12/15/tesla-starts-testing-robotaxis-in-austin-with-no-safety-driver",
+  "title": "Tesla starts testing robotaxis in Austin with no safety driver"
+ },
+ "b8c06b72e1aa": {
+  "checked": true,
+  "claim": "Nielsen reports streaming data on Meta by the end of 2027"
+ },
+ "b9825f63f6fc": {
+  "drop": "already arranged or known when said"
+ },
+ "b9eadec3116d": {
+  "verdict": "close",
+  "what": "By July 2026 its driverless cars were in Austin, Dallas, Houston and Miami, half a year late.",
+  "on": "2026-07-03",
+  "url": "https://thenextweb.com/news/tesla-robotaxi-miami-no-safety-monitor",
+  "title": "Tesla brings its Robotaxi to Miami, and drops the safety monitor"
+ },
+ "ba6e7f96f351": {
+  "drop": "the same call as another one"
+ },
+ "bc0de0351249": {
+  "drop": "someone else’s forecast or words"
+ },
+ "bc15daf0bf8d": {
+  "checked": true,
+  "verdict": "open"
+ },
+ "bc6c155b28ac": {
+  "by": "2016-07-21",
+  "checked": true,
+  "quote": "By most available information, Donald Trump will win the Republican nomination",
+  "certainty": "likely"
+ },
+ "bd9946aeb7ad": {
+  "drop": "the same call as another one"
+ },
+ "bde3360c73ff": {
+  "checked": true,
+  "by": "2029-12-31",
+  "claim": "The United States has 14 super carriers by the end of the decade",
+  "quote": "Within the decade, we're going to have 14 super carriers"
+ },
+ "be7933837133": {
+  "drop": "someone else’s forecast or words"
+ },
+ "bebed5f6de83": {
+  "checked": true
+ },
+ "bf0d09789330": {
+  "drop": "already arranged or known when said"
+ },
+ "bfe0440d748d": {
+  "keep": true,
+  "checked": true
+ },
+ "c00f0e65df62": {
+  "keep": true,
+  "checked": true
+ },
+ "c08ee6638f8f": {
+  "drop": "too vague to check"
+ },
+ "c14b7b693e2d": {
+  "verdict": "right",
+  "what": "In February 2024 Ultima began selling a machine that reads a whole genome for about $100.",
+  "on": "2024-02-06",
+  "url": "https://www.businesswire.com/news/home/20240206310974/en/Ultima-Announces-UG-100-and-Reveals-Disruptive-Cost-and-Accuracy-Profile-to-Enable-the-Era-of-the-%24100-Genome-and-Beyond",
+  "title": "Ultima Announces UG 100™ and Reveals Disruptive Cost and Accuracy Profile to Enable the Era of the $100 Genome and Beyond",
+  "checked": true
+ },
+ "c18ed7efd3da": {
+  "claim": "Apple launches one subscription that bundles the phone, watch and services in 2020",
+  "checked": true,
+  "verdict": "close",
+  "what": "Apple One launched in October 2020. It bundles the services, not the phone or watch.",
+  "on": "2020-10-30",
+  "url": "https://techcrunch.com/2020/10/29/apple-one-services-subscription-bundles-start-launching-tomorrow/",
+  "title": "Apple One services subscription bundles start launching tomorrow | TechCrunch"
+ },
+ "c22d101b97c4": {
+  "drop": "too loose to be checked"
+ },
+ "c2989825c070": {
+  "by": "2021-01-20",
+  "claim": "Donald Trump does not accept losing the 2020 election, and contests the results in several states",
+  "checked": true
+ },
+ "c355186d802a": {
+  "keep": true,
+  "checked": true
+ },
+ "c406f6cca687": {
+  "drop": "too vague to check"
+ },
+ "c507e69c54c7": {
+  "checked": true
+ },
+ "c553bc6f4cfc": {
+  "drop": "a summary of what they said, not their words"
+ },
+ "c59d9387a840": {
+  "drop": "too vague to check"
+ },
+ "c60ea6e70429": {
+  "by": "2024-07-18",
+  "checked": true
+ },
+ "c6188a8e70a5": {
+  "quote": "I don't believe that the Fed is going to hike rates next week",
+  "checked": true
+ },
+ "c63838367aee": {
+  "checked": true,
+  "by": "2024-07-18"
+ },
+ "c6bc6f5b2e40": {
+  "keep": true,
+  "checked": true,
+  "by": "2021-01-20",
+  "quote": "will very likely not finish his term and definitely not be elected",
+  "verdict": "close",
+  "what": "Trump lost the 2020 election, but did finish the term.",
+  "on": "2021-01-20",
+  "url": "https://www.nytimes.com/2020/11/07/us/politics/biden-election.html",
+  "title": "Biden Wins Presidency, Ending Four Tumultuous Years Under Trump"
+ },
+ "c6c8f9917146": {
+  "checked": true
+ },
+ "c6db1e06ddcd": {
+  "quote": "Jim Justice who's gonna win that Senate seat pretty easily"
+ },
+ "c776ed4f05a1": {
+  "drop": "the same call as another one"
+ },
+ "c77a77c027a9": {
+  "checked": true,
+  "certainty": "likely",
+  "source": {
+   "said": "2026-01-22"
+  }
+ },
+ "c9fdc386389a": {
+  "drop": "needs figures nobody publishes"
+ },
+ "ca4ebc25077a": {
+  "drop": "too vague to check"
+ },
+ "ca915faa5978": {
+  "quote": "not inconceivable that Donald Trump will win the election, but it probably won’t happen",
+  "checked": true
+ },
+ "cba0444e42f0": {
+  "checked": true,
+  "claim": "Republicans gain about 44 seats in the US House of Representatives in the 2022 midterm elections"
+ },
+ "cbc8f1a02e54": {
+  "drop": "He relays what polling and betting odds suggest about the Senate and says the future cannot be known"
+ },
+ "cc24b20cd6ec": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "cd0d3ba990f2": {
+  "drop": "someone else’s forecast or words"
+ },
+ "cd0fab78ee51": {
+  "claim": "Tesla starts a ride-hailing service in 2020 to compete with Uber and Lyft",
+  "quote": "we do think they're going to start a ride hailing service this year",
+  "checked": true
+ },
+ "cf546ddbc2c1": {
+  "drop": "the same call as another one"
+ },
+ "cf99536efd2e": {
+  "checked": true,
+  "claim": "Tesla's self-driving has a lower probability of an accident than the average experienced driver by the end of June 2025",
+  "quote": "having a probability of an accident that is better than the average experienced driver",
+  "verdict": "unclear"
+ },
+ "cfaf33aa9bc9": {
+  "claim": "The Fed’s rate is still below inflation at the end of 2026",
+  "verdict": "open"
+ },
+ "cfbdc0c8e17e": {
+  "drop": "too vague to check"
+ },
+ "d046b3acefa4": {
+  "checked": true
+ },
+ "d05c494dbcd7": {
+  "drop": "already arranged or known when said"
+ },
+ "d07636da8e20": {
+  "quote": "I don't think we're going to see a bill... that gets through",
+  "checked": true,
+  "claim": "Medicare for All does not become law in the two years from December 2026",
+  "by": "2028-12-12"
+ },
+ "d140e0bb5831": {
+  "drop": "already past when said"
+ },
+ "d19a6e323ef0": {
+  "drop": "too vague to check"
+ },
+ "d1bdbde7ab06": {
+  "checked": true
+ },
+ "d1f0252afbc4": {
+  "claim": "Republicans gain many seats in the House and several in the Senate in the 2026 midterms",
+  "checked": true,
+  "source": {
+   "said": "2026-07-31"
+  },
+  "verdict": "wrong",
+  "what": "Democrats won 260 House seats and gained nine in the Senate on 3 November 2026.",
+  "on": "2026-11-03",
+  "url": "https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/",
+  "title": "2026 House: the official result"
+ },
+ "d2a88df700cb": {
+  "drop": "the same call as another one"
+ },
+ "d2fa7e6d857f": {
+  "checked": true,
+  "claim": "No recession in the United States is declared in 2025",
+  "certainty": "likely"
+ },
+ "d327d2eb5227": {
+  "drop": "the same call as another one"
+ },
+ "d36d5c4ebb21": {
+  "verdict": "right",
+  "what": "The House impeached Donald Trump twice, on 18 December 2019 and 13 January 2021.",
+  "on": "2019-12-18",
+  "url": "https://www.reuters.com/article/us-usa-trump/house-impeaches-trump-after-u-s-capitol-siege-his-fate-in-senate-hands-idUSKBN29I2DB/",
+  "title": "U.S. House impeaches Trump for a second time; 10 Republicans vote yes | Reuters"
+ },
+ "d657ea2c6740": {
+  "drop": "already arranged or known when said"
+ },
+ "d67059181ec0": {
+  "verdict": "wrong",
+  "what": "Alphabet earned $73.8 billion in 2023, less than its $76 billion in 2021.",
+  "on": "2023-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm",
+  "title": "Alphabet annual report for 2023"
+ },
+ "d6a522cf4971": {
+  "drop": "the same call as another one"
+ },
+ "d6b414b2ca38": {
+  "drop": "already arranged or known when said"
+ },
+ "d7c3f3088dd6": {
+  "keep": true,
+  "verdict": "open",
+  "checked": true
+ },
+ "d8776d04c7b7": {
+  "checked": true,
+  "source": {
+   "said": "2026-08-31"
+  }
+ },
+ "d88695756504": {
+  "checked": true,
+  "quote": "Republican appointees on the Supreme Court are likely to overturn Roe v. Wade",
+  "by": "2022-06-30",
+  "verdict": "right",
+  "what": "The Supreme Court overturned Roe v. Wade on 24 June 2022.",
+  "on": "2022-06-24",
+  "url": "https://www.reuters.com/world/us/us-supreme-court-overturns-abortion-rights-landmark-2022-06-24/",
+  "title": "U.S. Supreme Court overturns Roe v. Wade, ends constitutional right to abortion | Reuters"
+ },
+ "d90bb3f74e88": {
+  "drop": "too vague to check"
+ },
+ "d982efe975d4": {
+  "drop": "He is voicing the strategy he urges on Republican leaders, which is advice rather than a forecast"
+ },
+ "da22a9c43e4f": {
+  "claim": "Republicans win the 2018 midterms by a surprisingly large margin"
+ },
+ "daa5b9c65e91": {
+  "drop": "only if something else happened first"
+ },
+ "db23b410d18c": {
+  "drop": "set no date"
+ },
+ "dba09b718069": {
+  "drop": "A passing mention of what others expected ('is expected to receive'), not his own forecast"
+ },
+ "dbad9df0d7fb": {
+  "checked": true
+ },
+ "dc3a3b6a61f6": {
+  "drop": "'These mistakes' by pundits is not a specific thing an outsider can look up"
+ },
+ "dc73bb7aa965": {
+  "drop": "too vague to check"
+ },
+ "dc79e14d7d20": {
+  "drop": "someone else’s forecast or words"
+ },
+ "dccf963d116a": {
+  "drop": "already arranged or known when said"
+ },
+ "dcd547da9611": {
+  "drop": "too vague to check",
+  "dropped": "the page is gone"
+ },
+ "deb14c2dce4a": {
+  "quote": "Democrats win the House in the 2026 midterms",
+  "checked": true
+ },
+ "debe7e3ffe20": {
+  "drop": "the same call as another one"
+ },
+ "df0a980bc5ae": {
+  "drop": "already past when said"
+ },
+ "dff25a619e5f": {
+  "drop": "the same call as another one"
+ },
+ "e00ae09820f1": {
+  "drop": "the page is dated later or earlier than the words"
+ },
+ "e0a37b397d68": {
+  "drop": "too vague to check"
+ },
+ "e0dcac1fdfd4": {
+  "drop": "'On track to lose' describes where polls and odds stood that day, not a stated expectation of the result"
+ },
+ "e11d6c3c71e5": {
+  "checked": true
+ },
+ "e16e702ff465": {
+  "drop": "set no limit",
+  "again": {
+   "quote": "I do not believe we will have to wait much longer"
+  }
+ },
+ "e1bd25b2c886": {
+  "drop": "too vague to check"
+ },
+ "e21082305805": {
+  "checked": true,
+  "verdict": "close",
+  "what": "In January 2018 SoftBank bought existing shares at a value 30% lower, but new shares sold at the old price.",
+  "on": "2018-01-18",
+  "url": "https://www.reuters.com/article/us-uber-softbank-tender/softbank-is-now-ubers-largest-shareholder-as-deal-closes-idUSKBN1F72WL/",
+  "title": "SoftBank is now Uber's largest shareholder as deal closes"
+ },
+ "e2f0cac4f3a7": {
+  "checked": true,
+  "claim": "Tesla uses Optimus humanoid robots for tasks in its own factories during 2025",
+  "quote": "So we expect to use Optimus for those tasks at our factories",
+  "source": {
+   "said": "2025-01-29"
+  },
+  "verdict": "wrong",
+  "what": "In January 2026 Musk said no Optimus robots were doing useful work at Tesla yet.",
+  "on": "2026-01-28",
+  "url": "https://electrek.co/2026/01/28/musk-admits-no-optimus-robots-are-doing-useful-work-at-tesla-after-claiming-otherwise/",
+  "title": "Musk admits no Optimus robots are doing 'useful work' at Tesla — after claiming otherwise | Electrek"
+ },
+ "e34c6f2cbfa3": {
+  "drop": "someone else’s forecast or words"
+ },
+ "e353df95cd22": {
+  "drop": "about someone’s health"
+ },
+ "e37fd4576946": {
+  "drop": "too vague to check"
+ },
+ "e3dcc2a4376f": {
+  "keep": true
+ },
+ "e3e16c7558d7": {
+  "drop": "only if something else happened first"
+ },
+ "e3e479ac6d50": {
+  "drop": "already arranged or known when said"
+ },
+ "e3f68e3bd589": {
+  "claim": "Democrats lose between three and six Senate seats in the 2022 midterms"
+ },
+ "e431f1855086": {
+  "drop": "someone else’s forecast or words"
+ },
+ "e471f4025702": {
+  "drop": "already arranged or known when said"
+ },
+ "e4cc40469497": {
+  "checked": true,
+  "verdict": "unclear"
+ },
+ "e4d83d952795": {
+  "checked": true
+ },
+ "e4dba1e13808": {
+  "drop": "the same call as another one"
+ },
+ "e5180ffd4bd4": {
+  "drop": "someone else’s forecast or words"
+ },
+ "e5299afb836c": {
+  "drop": "too vague to check"
+ },
+ "e5d93cdbd8a6": {
+  "drop": "the page grades their predictions after the fact"
+ },
+ "e61d687c443b": {
+  "drop": "already arranged or known when said"
+ },
+ "e6adf6ab0e17": {
+  "drop": "someone else’s forecast or words"
+ },
+ "e707cb72dda9": {
+  "checked": true
+ },
+ "e746f488347b": {
+  "keep": true,
+  "checked": true
+ },
+ "e9568862aa06": {
+  "claim": "James Talarico does not win the 2026 Texas Senate race",
+  "quote": "I don't think Texas is going to vote for somebody like Tallarico",
+  "checked": true
+ },
+ "e9c6db18be4f": {
+  "drop": "a question, not an answer"
+ },
+ "ea77153b1dec": {
+  "by": "2020-11-08",
+  "claim": "Pennsylvania is still counting votes for days after the 2020 election",
+  "checked": true
+ },
+ "ea9090b00870": {
+  "drop": "the same call as another one"
+ },
+ "ec581392661d": {
+  "drop": "only if something else happened first"
+ },
+ "ec99133a8839": {
+  "drop": "too vague to check"
+ },
+ "ece2acb8ae7f": {
+  "drop": "too vague to check"
+ },
+ "ed8b25bd9600": {
+  "drop": "only if something else happened first"
+ },
+ "eda2b4cdd562": {
+  "drop": "too vague to check"
+ },
+ "edb8ec0287c6": {
+  "drop": "set no limit"
+ },
+ "ee4c35188dd0": {
+  "drop": "already past when said"
+ },
+ "ee5fa52ef2f0": {
+  "topic": "world"
+ },
+ "eebbe278f8f5": {
+  "drop": "only if something else happened first"
+ },
+ "eed856cdfda5": {
+  "drop": "too vague to check"
+ },
+ "f03a2c5444a0": {
+  "drop": "someone else’s forecast or words"
+ },
+ "f064582ca2ee": {
+  "drop": "already arranged or known when said"
+ },
+ "f07f46a1952f": {
+  "checked": true
+ },
+ "f0a15d29d548": {
+  "drop": "the same call as another one"
+ },
+ "f0f7efde2bba": {
+  "drop": "already arranged or known when said"
+ },
+ "f21c8c07b5cb": {
+  "drop": "The 8.5 points is one fundamentals input to the model, which its own snapshot put near D+7, not Silver's forecast"
+ },
+ "f381ccd39b06": {
+  "drop": "too vague to check"
+ },
+ "f5bc6d9f3e66": {
+  "drop": "already arranged or known when said"
+ },
+ "f62d141a6531": {
+  "claim": "Goods of almost every kind are in short supply in the United States by late June 2025",
+  "by": "2025-06-26",
+  "source": {
+   "said": "2025-04-29"
+  },
+  "verdict": "wrong",
+  "what": "US companies’ stocks of goods were growing in June 2025, not running out.",
+  "on": "2025-06-30",
+  "url": "https://www.the-lmi.com/june-2025-logistics-managers-index.html",
+  "title": "June 2025 Logistics Managers' Index - LOGISTICS MANAGERS' INDEX",
+  "checked": true
+ },
+ "f6ebd277df54": {
+  "by": "2017-02-03",
+  "checked": true,
+  "claim": "Donald Trump names a United States Supreme Court nominee within two weeks of his inauguration on 20 January 2017",
+  "source": {
+   "said": "2017-01-13"
+  }
+ },
+ "f7ab7e55c622": {
+  "checked": true
+ },
+ "f8bd49739f14": {
+  "checked": true,
+  "verdict": "wrong",
+  "what": "The WTO’s appeals body lost its quorum on 11 December 2019, almost a year late.",
+  "on": "2019-12-11",
+  "url": "https://www.congress.gov/crs-product/LSB10385",
+  "title": "The WTO’s Appellate Body Loses Its Quorum"
+ },
+ "f9cf4a10a476": {
+  "drop": "already arranged or known when said"
+ },
+ "f9e15fc2df4e": {
+  "claim": "Tesla runs a paid driverless ride service in Austin in June 2025",
+  "checked": true,
+  "verdict": "close",
+  "what": "Paid rides began on 22 June 2025, but with a Tesla employee in the passenger seat.",
+  "on": "2025-06-22",
+  "url": "https://www.reuters.com/business/autos-transportation/tesla-tiptoes-into-long-promised-robotaxi-service-2025-06-22/",
+  "title": "Tesla rolls out robotaxis in Texas test | Reuters"
+ },
+ "fa037de0cd88": {
+  "claim": "By the end of 2026 people no longer bother writing code, because AI produces the program directly",
+  "verdict": "open",
+  "checked": true
+ },
+ "fa66890f4752": {
+  "drop": "already arranged or known when said"
+ },
+ "fb3e64204c93": {
+  "keep": true
+ },
+ "fbdb520c6205": {
+  "checked": true,
+  "by": "2016-02-23",
+  "source": {
+   "said": "2016-02-16"
+  },
+  "verdict": "right",
+  "what": "Jeb Bush quit on 20 February 2016 after finishing fourth in South Carolina.",
+  "on": "2016-02-20",
+  "url": "https://www.theguardian.com/us-news/2016/feb/20/jeb-bush-suspends-presidential-campaign-south-carolina-primary-donald-trump",
+  "title": "Jeb Bush ends presidential bid after Donald Trump wins in South Carolina | US elections 2016 | The Guardian"
+ },
+ "fc77f3ddf698": {
+  "claim": "Brian Kemp wins the 2022 race for governor of Georgia",
+  "checked": true,
+  "quote": "Brian Kemp is going to win by a thousand points"
+ },
+ "fe2f9b1a7562": {
+  "drop": "too vague to check"
+ },
+ "fe6b7e00ceb5": {
+  "claim": "More embarrassing messages of Hillary Clinton’s come out before the 2016 election"
+ },
+ "feeb4a64e060": {
+  "drop": "the same call as another one"
+ },
+ "fef05ab87c56": {
+  "claim": "Japan does not get its 27,500 AI chips before the second quarter of 2027",
+  "checked": true,
+  "by": "2027-03-31",
+  "quote": "the Japanese probably won't get their 27,500, I think is the number"
+ },
+ "ff2db531bdae": {
+  "drop": "too vague to check"
+ },
+ "305751a9b637": {
+  "dropped": "the page is dated later than the words"
+ },
+ "374ba7c28b42": {
+  "dropped": "only if something else happened first"
+ },
+ "8ca570c13ed6": {
+  "dropped": "the claim leaves out what the crisis was to be about"
+ },
+ "1d434c95ac45": {
+  "dropped": "a summary of what they said, not their words"
+ },
+ "9d4208754221": {
+  "again": {
+   "verdict": "close"
+  }
+ },
+ "cd5cc3ac05d2": {
+  "again": {
+   "quote": "I'd be shocked if it's not next year, at the latest"
+  }
+ },
+ "fad65caac846": {
+  "again": {
+   "quote": "I don’t think we will waste more than 5 years"
+  }
+ },
+ "f0e2b8ed7f7b": {
+  "again": {
+   "quote": "I don’t believe the Democratic Party will be able to take back",
+   "shared": "house-2026",
+   "side": "no"
+  }
+ },
+ "ae4556051027": {
+  "again": {
+   "quote": "I would be stunned if the Russians were not doing the same thing"
+  }
+ },
+ "1ebd6344e382": {
+  "again": {
+   "quote": "it won’t happen this year, won’t happen next year"
+  }
+ },
+ "172625c90e23": {
+  "again": {
+   "shared": "house-2026",
+   "side": "no"
+  }
+ },
+ "6d2d0067b837": {
+  "again": {
+   "shared": "house-2026",
+   "side": "yes"
+  }
+ },
+ "51bf998bfae9": {
+  "again": {
+   "shared": "house-2026",
+   "side": "yes"
+  }
+ },
+ "3bfd15c4b8a1": {
+  "again": {
+   "shared": "president-2024",
+   "side": "yes"
+  }
+ },
+ "21764009bed5": {
+  "again": {
+   "shared": "president-2024",
+   "side": "yes"
+  }
+ },
+ "f01f4b902d04": {
+  "again": {
+   "shared": "president-2024",
+   "side": "no"
+  }
+ },
+ "602fbce5dad8": {
+  "again": {
+   "shared": "president-2024",
+   "side": "yes"
+  }
+ },
+ "db1a727510e7": {
+  "again": {
+   "shared": "biden-nominee-2024",
+   "side": "yes"
+  }
+ },
+ "679ee7034a14": {
+  "again": {
+   "shared": "recession-2023",
+   "side": "yes"
+  }
+ },
+ "74012d65ca38": {
+  "again": {
+   "shared": "recession-2023",
+   "side": "yes"
+  }
+ },
+ "5fb41ccad1a9": {
+  "again": {
+   "shared": "president-2020",
+   "side": "no"
+  }
+ },
+ "0e0442a26db7": {
+  "again": {
+   "shared": "president-2020",
+   "side": "no"
+  }
+ },
+ "caacd81867bd": {
+  "again": {
+   "shared": "president-2020",
+   "side": "no"
+  }
+ },
+ "0609e3515255": {
+  "again": {
+   "shared": "house-2018",
+   "side": "yes"
+  }
+ },
+ "52b11474533c": {
+  "again": {
+   "shared": "house-2018",
+   "side": "yes"
+  }
+ },
+ "b763539b145f": {
+  "again": {
+   "shared": "president-2016",
+   "side": "yes"
+  }
+ },
+ "453bbb7ddb36": {
+  "again": {
+   "verdict": "close"
+  }
+ },
+ "3c0ebbced149": {
+  "again": {
+   "outcome": {
+    "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+    "title": "Real Gross Domestic Product | FRED"
+   }
+  }
+ },
+ "9c6af1132823": {
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine",
+    "title": "Pfizer–BioNTech COVID-19 vaccine"
+   }
+  }
+ },
+ "5263298aa481": {
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Kyndryl",
+    "title": "Kyndryl"
+   }
+  }
+ },
+ "6d9a8d72d8f7": {
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Arvind_Krishna",
+    "title": "Arvind Krishna"
+   }
+  }
+ },
+ "2225ead4287f": {
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Scratch_(programming_language)",
+    "title": "Scratch (programming language)"
+   }
+  }
+ },
+ "e034b09f9d6c": {
+  "again": {
+   "outcome": {
+    "url": "https://en.wikipedia.org/wiki/Carried_interest",
+    "title": "Carried interest"
+   }
+  }
+ }
+}

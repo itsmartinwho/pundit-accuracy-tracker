@@ -1,0 +1,51 @@
+.how { padding-top: clamp(28px, 3vw, 48px); }
+.how h1 { font-size: clamp(56px, 9vw, 150px); }
+.cut { margin-top: clamp(26px, 3.4vw, 52px); }
+.cut li { position: relative; display: flex; align-items: end; gap: 22px; width: calc(100% - var(--i) * 9%); padding: 16px 24px 12px; margin-top: -6px; background: var(--card); box-shadow: var(--lift-1); border-radius: 6px; z-index: var(--i); }
+.cut li:nth-child(even) { background: var(--card-high); }
+.cut li:last-child { background: var(--right); color: #fff3ec; box-shadow: var(--lift-2); }
+.cut b { font-size: clamp(40px, 5.2vw, 78px); min-width: 3.5em; }
+.cut span { font-size: clamp(18px, 1.9vw, 27px); padding-bottom: .22em; }
+.checked { margin-top: clamp(64px, 8vw, 120px); }
+.checked h2 { font-size: clamp(40px, 5.4vw, 80px); }
+.checked > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 26px clamp(24px, 4vw, 64px); margin-top: 28px; }
+.checked figure { border-top: 3px solid var(--ink); padding-top: 14px; }
+.checked figcaption { font-size: 23px; }
+.checked b { display: block; font-size: 92px; margin: 14px 0 12px; }
+.checked b i { font-style: normal; font-size: .42em; color: var(--ink-2); }
+.ticks { display: flex; flex-wrap: wrap; gap: 4px; max-width: 336px; }
+.ticks i { width: 10px; height: 18px; border-radius: 2px; background: var(--right); }
+.ticks .bad { background: none; box-shadow: inset 0 0 0 2.5px var(--wrong); }
+.rules { margin-top: clamp(64px, 8vw, 120px); border-bottom: 3px solid var(--ink); }
+.rules details { border-top: 3px solid var(--ink); }
+.rules summary { list-style: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; padding: 20px 0; font-size: clamp(24px, 2.7vw, 38px); }
+.rules summary::-webkit-details-marker { display: none; }
+.rules summary::after { content: ''; width: 22px; height: 22px; flex: none; background: linear-gradient(var(--ink) 0 0) center / 100% 4px no-repeat, linear-gradient(var(--ink) 0 0) center / 4px 100% no-repeat; transition: transform .3s var(--ease); }
+.rules details[open] summary::after { background: linear-gradient(var(--ink) 0 0) center / 100% 4px no-repeat; }
+.rules details > div { padding: 2px 0 34px; max-width: 900px; font-size: 18px; }
+.rules p + p { margin-top: 12px; }
+.rules a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.ticked li { position: relative; padding: 9px 0 9px 32px; }
+.ticked li::before { content: ''; position: absolute; left: 2px; top: 14px; width: 16px; height: 8px; border: solid var(--right); border-width: 0 0 4px 4px; transform: rotate(-45deg); }
+.rules table { border-collapse: collapse; width: 100%; }
+.rules th { text-align: left; font-weight: 680; font-stretch: 80%; }
+.verdicts { margin-bottom: 22px; }
+.verdicts th { white-space: nowrap; font-size: 22px; padding-right: 32px; }
+.verdicts th .mark { display: inline-block; vertical-align: -6px; margin-right: 12px; }
+.verdicts td, .verdicts th, .effort td, .effort th { padding-block: 11px; border-bottom: 1px solid var(--rule); }
+.verdicts td:last-child { font-size: 34px; text-align: right; padding-left: 20px; }
+.effort { margin-top: 20px; }
+.effort th:not(:first-child), .effort td { text-align: right; }
+.effort td, .effort th { padding-block: 7px; }
+.effort thead th { font-size: 15px; color: var(--ink-2); }
+.plain { display: flex; flex-wrap: wrap; gap: 10px 30px; font-size: 21px; }
+.credits { columns: 2; column-gap: 48px; font-size: 16px; }
+.credits li { break-inside: avoid; padding: 5px 0; }
+.credits + p { margin-top: 18px; }
+@media (max-width: 720px) {
+  .cut li { width: calc(100% - var(--i) * 3%); flex-direction: column; align-items: start; gap: 2px; padding: 14px 16px 10px; }
+  .credits { columns: 1; }
+  .verdicts td:nth-child(2) { font-size: 16px; }
+  .verdicts th { padding-right: 14px; font-size: 19px; }
+  .effort { font-size: 15px; }
+}

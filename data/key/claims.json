@@ -1,0 +1,212 @@
+[
+ {
+  "id": "7d2872fe4c4e",
+  "ok": true
+ },
+ {
+  "id": "2c5f255eed39",
+  "ok": true
+ },
+ {
+  "id": "d2f1c6b95bd9",
+  "ok": true
+ },
+ {
+  "id": "1e8b4eda2467",
+  "ok": true
+ },
+ {
+  "id": "248829112f41",
+  "ok": true
+ },
+ {
+  "id": "cba0444e42f0",
+  "ok": true
+ },
+ {
+  "id": "2ca9b9b712a1",
+  "ok": true
+ },
+ {
+  "id": "b8c06b72e1aa",
+  "ok": true
+ },
+ {
+  "id": "2fe4c90830dd",
+  "ok": true
+ },
+ {
+  "id": "c6db1e06ddcd",
+  "ok": true
+ },
+ {
+  "id": "455ba467acaa",
+  "ok": true
+ },
+ {
+  "id": "bc6c155b28ac",
+  "ok": true
+ },
+ {
+  "id": "4b69a878747c",
+  "ok": true
+ },
+ {
+  "id": "825be879412b",
+  "ok": true
+ },
+ {
+  "id": "6baf907fcab1",
+  "ok": false,
+  "why": "The claim states flatly that Biden will be the nominee, but Gingrich attached 'barring some kind of major health incident' to that prediction in the very next sentence, and both the claim and the quote drop it.",
+  "removed": true
+ },
+ {
+  "id": "6ce5f13b7b4b",
+  "ok": true
+ },
+ {
+  "id": "4a46a7889703",
+  "ok": true
+ },
+ {
+  "id": "d8776d04c7b7",
+  "ok": true
+ },
+ {
+  "id": "3e073a31b5de",
+  "ok": true
+ },
+ {
+  "id": "cfaf33aa9bc9",
+  "ok": true
+ },
+ {
+  "id": "e21082305805",
+  "ok": true
+ },
+ {
+  "id": "0e705486e072",
+  "ok": true
+ },
+ {
+  "id": "487e6a29d75b",
+  "ok": true
+ },
+ {
+  "id": "3f7ce6c019f6",
+  "ok": true
+ },
+ {
+  "id": "395f6182cc1a",
+  "ok": true
+ },
+ {
+  "id": "2082ae24fccb",
+  "ok": true,
+  "note": "The reader took a date from elsewhere on the page. The page itself is dated 6 May 2020, as published."
+ },
+ {
+  "id": "53c48fb20a94",
+  "ok": true
+ },
+ {
+  "id": "6b5a2b6fd3c4",
+  "ok": true
+ },
+ {
+  "id": "d1f0252afbc4",
+  "ok": false,
+  "why": "The claim (Republicans gain seats in both chambers) is weaker than the words, which predict 'substantial seats in the House and several seats in the Senate'."
+ },
+ {
+  "id": "6b27fb03b021",
+  "ok": false,
+  "why": "The page says Musk spoke on Tuesday (1 December 2020, not 2 December), so 'ten years from now' ends 1 December 2030, not 31 December 2030."
+ },
+ {
+  "id": "b870f22aae31",
+  "ok": true
+ },
+ {
+  "id": "6fa2ea8a182b",
+  "ok": false,
+  "why": "The page dates the million figure with 'A year from now' (22 April 2020), not the 31 December 2020 deadline used."
+ },
+ {
+  "id": "d07636da8e20",
+  "ok": false,
+  "why": "Reich's point rests on a Trump veto, so 'gets through' means becoming law over the next two years, not merely passing Congress before election day as the claim says."
+ },
+ {
+  "id": "1ad3bade98f0",
+  "ok": true
+ },
+ {
+  "id": "fe6b7e00ceb5",
+  "ok": true
+ },
+ {
+  "id": "6906d4aa4755",
+  "ok": true
+ },
+ {
+  "id": "a5ddd520ea31",
+  "ok": true
+ },
+ {
+  "id": "7b4afa47e186",
+  "ok": true
+ },
+ {
+  "id": "8ede939bd582",
+  "ok": false,
+  "why": "said_on is wrong: the page says Gingrich wrote this on Thursday, which is 1 November 2018, not 2 November."
+ },
+ {
+  "id": "d36d5c4ebb21",
+  "ok": true
+ },
+ {
+  "id": "051ef092e19d",
+  "ok": true
+ },
+ {
+  "id": "8d59b1c772d3",
+  "ok": false,
+  "why": "The page is an English rendering from a Korean outlet of a CNBC interview (so the words are not verifiably Roubini's own), and it says the interview was on the 6th, not 7 July.",
+  "removed": true
+ },
+ {
+  "id": "6df74001244e",
+  "ok": true
+ },
+ {
+  "id": "9fa8147a100c",
+  "ok": true
+ },
+ {
+  "id": "bde3360c73ff",
+  "ok": true
+ },
+ {
+  "id": "2f035066cfe1",
+  "ok": true
+ },
+ {
+  "id": "905ae2d2ea4b",
+  "ok": true
+ },
+ {
+  "id": "75c202486efd",
+  "ok": true
+ },
+ {
+  "id": "77a75a18ce82",
+  "ok": true
+ },
+ {
+  "id": "ad77c8c12ac0",
+  "ok": true
+ }
+]

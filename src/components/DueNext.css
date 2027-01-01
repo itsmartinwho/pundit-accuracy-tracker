@@ -1,0 +1,41 @@
+.dn-all { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 6px; background: var(--ink); color: var(--card-high); font-size: 21px; box-shadow: var(--lift-1); transition: transform .25s var(--ease), box-shadow .25s; }
+.dn-all:hover { transform: translateY(-2px); box-shadow: var(--lift-2); }
+.dn { --gap: 18px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px var(--gap); }
+.dn li { display: flex; flex-direction: column; gap: 14px; }
+/* One line runs over all the cards due in the same month. */
+.dn h3 { position: relative; height: 34px; border-bottom: 3px solid var(--ink); font-size: 24px; white-space: nowrap; }
+.dn h3 span { visibility: hidden; }
+.dn-first h3 span { visibility: visible; }
+.dn-more h3::after { content: ''; position: absolute; left: 100%; bottom: -3px; width: var(--gap); height: 3px; background: var(--ink); }
+.dn-card { flex: 1; display: flex; flex-direction: column; min-height: 340px; box-shadow: var(--lift-1); transition: transform .3s var(--ease), box-shadow .3s; }
+.dn-card:hover, .dn-card:focus-visible { transform: translateY(-5px); box-shadow: var(--lift-2); }
+.dn-stub { position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; padding: 18px 20px 16px; border-bottom: 2px dashed #1f141855; }
+.dn-stub::before, .dn-stub::after { content: ''; position: absolute; bottom: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--paper); }
+.dn-stub::before { left: -10px; }
+.dn-stub::after { right: -10px; }
+.dn-date { display: flex; align-items: baseline; gap: 8px; }
+.dn-date b { font-size: 84px; line-height: .8; }
+.dn-date span { font-size: 36px; }
+.dn-left { font-size: 19px; color: var(--ink-2); white-space: nowrap; }
+.dn-claim { padding: 20px 20px 14px; font-size: 25px; text-wrap: pretty; }
+.dn-foot { display: grid; grid-template-columns: minmax(0, 1fr) 108px; align-items: end; gap: 8px; margin-top: auto; padding-left: 20px; }
+.dn-by { display: grid; align-self: end; padding-bottom: 16px; }
+.dn-by b { font-size: 20px; }
+.dn-bust { display: flex; align-items: flex-end; height: 128px; margin-right: 8px; overflow: clip; }
+.dn-bust .bust { filter: drop-shadow(-2px 0 5px #1f141826); }
+
+@media (max-width: 1100px) {
+  .dn { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dn li:nth-child(even) h3::after, .dn .dn-on2 h3 { display: none; }
+}
+@media (min-width: 1101px) {
+  .dn li:nth-child(4n) h3::after, .dn .dn-on4 h3 { display: none; }
+}
+@media (max-width: 600px) {
+  .dn { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+  .dn li h3 { display: none; }
+  .dn li.dn-first h3, .dn li:first-child h3 { display: block; }
+  .dn li h3::after { display: none; }
+  .dn-card { min-height: 0; }
+  .dn-claim { font-size: 23px; }
+}

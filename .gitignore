@@ -31,3 +31,9 @@ dist-ssr
 .vercel
 .env*
 !.env.example
+
+# Pipeline working files: other people's full text, caches and logs. Never committed.
+work/
+
+# TypeScript cache
+*.tsbuildinfo

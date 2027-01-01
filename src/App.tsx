@@ -1,50 +1,41 @@
-import { useEffect } from "react";
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import Index from "./pages/Index";
-import SippDetail from "./pages/SippDetail";
-import About from "./pages/About";
-import NotFound from "./pages/NotFound";
-import { SiteAnalytics } from "@/components/SiteAnalytics";
+import { Suspense, lazy, useEffect } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { Shell } from './components/Shell';
+import { SiteAnalytics } from './components/SiteAnalytics';
+import { DataGate } from './lib/data';
+import Home from './pages/Home';
 
-const queryClient = new QueryClient();
+const PersonPage = lazy(() => import('./pages/Person'));
+const Predictions = lazy(() => import('./pages/Predictions'));
+const How = lazy(() => import('./pages/How'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
-// A new page starts at its top, or at the section its link names (/about#data).
-const ScrollOnNavigate = () => {
+function ScrollToTop() {
   const { pathname, hash } = useLocation();
-  useEffect(() => {
-    if (hash) {
-      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
-      if (target) {
-        target.scrollIntoView();
-        return;
-      }
-    }
-    window.scrollTo(0, 0);
-  }, [pathname, hash]);
+  useEffect(() => { if (!hash) window.scrollTo({ top: 0, behavior: 'instant' }); }, [pathname, hash]);
   return null;
-};
+}
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <ScrollOnNavigate />
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/sipp/:id" element={<SippDetail />} />
-          <Route path="/about" element={<About />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
+export default function App() {
+  return (
+    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <ScrollToTop />
+      <Shell>
+        <DataGate>
+          <Suspense fallback={null}>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/person/:id" element={<PersonPage />} />
+              <Route path="/predictions" element={<Predictions />} />
+              <Route path="/how" element={<How />} />
+              <Route path="/about" element={<Navigate to="/how" replace />} />
+              <Route path="/sipp/:id" element={<Navigate to="/" replace />} />
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </Suspense>
+        </DataGate>
+      </Shell>
       <SiteAnalytics />
-    </TooltipProvider>
-  </QueryClientProvider>
-);
-
-export default App;
+    </BrowserRouter>
+  );
+}

@@ -1,0 +1,13 @@
+.bust { width: 100%; height: auto; user-select: none; }
+.cutout { height: auto; user-select: none; }
+.shape { display: block; fill: var(--ink); }
+.shape text { fill: var(--paper); }
+.face { position: relative; display: block; width: var(--s); height: calc(var(--s) * 1.08); flex: none; overflow: clip; overflow-clip-margin: 0; border-radius: 0 0 calc(var(--s) * .1) calc(var(--s) * .1); }
+.face::before { content: ''; position: absolute; inset: 28% 0 0; background: var(--paper-deep); border-radius: calc(var(--s) * .1); }
+.face .bust { position: absolute; bottom: 0; left: 5%; width: 90%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.mark { flex: none; }
+.stamp { display: inline-block; font-size: var(--stamp, 40px); line-height: 1; padding: .16em .3em .1em; border: .1em solid; border-radius: .14em; transform: rotate(-7deg); letter-spacing: .02em; mix-blend-mode: multiply; }
+.stamp-right { color: var(--right); }
+.stamp-close { color: var(--right); border-style: dashed; }
+.stamp-wrong { color: var(--wrong); }
+.stamp-open { color: var(--ink-2); }

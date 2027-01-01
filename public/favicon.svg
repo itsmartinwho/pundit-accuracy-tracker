@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- A rating on the 1-to-3 rule: the app's mark. -->
-  <rect width="32" height="32" rx="6" fill="#F6F3EC"/>
-  <path d="M4.5 17.5h23M5.5 11.5v6M16 11.5v6M26.5 11.5v6" stroke="#17171C" stroke-width="2" fill="none"/>
-  <circle cx="20.5" cy="17.5" r="5" fill="#2B47C9"/>
+  <!-- The staircase from the home page: whoever stands highest was right most often. -->
+  <rect width="32" height="32" rx="5" fill="#f9d6c8"/>
+  <path d="M4 20h7v8H4zM12.5 13h7v15h-7zM21 5h7v23h-7z" fill="#0b6b45"/>
+  <path d="M21 5h7v5h-7z" fill="#1f1418"/>
 </svg>

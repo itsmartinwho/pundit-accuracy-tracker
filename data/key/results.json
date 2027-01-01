@@ -1,0 +1,17 @@
+[
+ {
+  "step": "missed",
+  "checked": 14,
+  "wrong": 11
+ },
+ {
+  "step": "claim",
+  "checked": 110,
+  "wrong": 8
+ },
+ {
+  "step": "verdict",
+  "checked": 110,
+  "wrong": 7
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "president-2016": { "title": "2016 election", "yes": "Trump", "no": "Clinton", "answer": "yes", "what": "Donald Trump won with 304 electoral votes.", "url": "https://www.archives.gov/electoral-college/2016" },
+ "house-2018": { "title": "2018 House", "yes": "Democrats", "no": "Republicans", "answer": "yes", "what": "Democrats gained 40 seats and took the House with 235.", "url": "https://www.nbcnews.com/politics/elections/democrats-gain-40-house-seats-nbc-projects-tj-cox-wins-n944986" },
+ "president-2020": { "title": "2020 election", "yes": "Biden", "no": "Trump", "answer": "yes", "what": "Joe Biden won with 306 electoral votes.", "url": "https://www.archives.gov/electoral-college/2020" },
+ "house-2022": { "title": "Red wave in 2022", "yes": "Yes", "no": "No", "answer": "no", "what": "Republicans won the House by only 222 to 213 and did not win the Senate.", "url": "https://www.cookpolitical.com/analysis/house/house-overview/22-things-we-learned-2022-house-edition-11-17" },
+ "recession-2023": { "title": "Recession in 2023", "yes": "Yes", "no": "No", "answer": "no", "what": "No month of 2023 was in a recession.", "url": "https://fred.stlouisfed.org/series/USREC" },
+ "biden-nominee-2024": { "title": "Biden nominated in 2024", "yes": "Yes", "no": "No", "answer": "no", "what": "Joe Biden withdrew in July 2024 and Kamala Harris was nominated.", "url": "https://apnews.com/article/harris-democratic-presidential-nomination-eb43b6b346cc644b2d195315cb2bfb20" },
+ "president-2024": { "title": "2024 election", "yes": "Trump", "no": "Harris", "answer": "yes", "what": "Donald Trump won with 312 electoral votes.", "url": "https://www.archives.gov/electoral-college/2024" },
+ "recession-2025": { "title": "Recession in 2025", "yes": "Yes", "no": "No", "answer": "no", "what": "No month of 2025 was in a recession.", "url": "https://fred.stlouisfed.org/series/USREC" },
+ "ukraine-ends-2025": { "title": "Ukraine war over by end of 2025", "yes": "Yes", "no": "No", "answer": "no", "what": "Fighting went on into 2026 without a lasting ceasefire.", "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-attempts-trump-putin-ef64c81a92187ed2165f4a62101c9e2c" },
+ "house-2026": { "title": "2026 House", "yes": "Democrats", "no": "Republicans", "answer": "yes", "what": "Democrats took the House with 260 seats.", "url": "https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/" }
+}

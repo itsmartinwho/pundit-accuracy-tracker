@@ -1,0 +1,52 @@
+.calls { overflow-x: clip; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 72px clamp(36px, 5vw, 84px); }
+.pile { min-width: 0; max-width: 720px; width: 100%; container-type: inline-size; }
+.calls .pile h2 { font-size: min(92px, 12.4cqw); white-space: nowrap; margin-bottom: clamp(22px, 2.4vw, 34px); }
+
+.pile-stage { position: relative; height: 660px; margin-bottom: 30px; cursor: pointer; touch-action: pan-y; user-select: none; -webkit-tap-highlight-color: transparent; }
+.pile-stage:focus-visible { outline: 0; }
+.pile-stage:focus-visible .sheet:not(.sheet-under) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.sheet { position: absolute; inset: 0; background: var(--card-high); border-radius: 3px; box-shadow: var(--lift-2), 0 0 0 1px #1f141814; transition: transform .45s var(--ease), opacity .45s, background .45s; --h: min(330px, 54cqw); }
+.sheet-under { background: var(--card); pointer-events: none; }
+.sheet-print { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 0 clamp(18px, 4.6cqw, 32px) 22px; transition: opacity .15s; }
+.sheet-under .sheet-print { opacity: 0; transition: opacity .2s .24s; }
+
+.sheet header { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; height: 88px; flex: none; padding-right: 132px; border-bottom: 5px double var(--ink); line-height: 1.1; }
+.sheet header a { font-size: clamp(24px, 5.2cqw, 32px); }
+.sheet header a:hover, .sheet header a:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.sheet header span { font-size: 15px; color: var(--ink-2); margin-top: 3px; }
+
+.sheet-head { flex: 1; min-height: 0; margin-top: 18px; }
+.sheet-head h3 { text-wrap: balance; line-height: .9; font-size: 48px; }
+
+.sheet footer { position: relative; z-index: 1; flex: none; width: calc(100% - var(--h) * .72); padding-top: 16px; }
+.sheet-quote { font-size: 15px; line-height: 1.35; color: var(--ink-2); padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--rule); text-wrap: balance; }
+.sheet-what { font-size: 17px; line-height: 1.38; text-wrap: pretty; }
+.sheet-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; font-size: 15px; }
+.sheet-links a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #1f141866; }
+.sheet-links a:hover { text-decoration-color: var(--ink); }
+
+.sheet .stamp { position: absolute; top: 18px; right: -12px; --stamp: clamp(40px, 9cqw, 56px); transform: rotate(8deg); transition: transform .45s var(--ease) .1s; }
+.sheet-under .stamp { transform: rotate(8deg) scale(1.3); }
+
+/* The picture's own side edges fall outside the sheet, where they are cut off. */
+.sheet-clip { position: absolute; inset: 0; overflow: hidden; border-radius: 3px; pointer-events: none; }
+.sheet-who { position: absolute; bottom: 0; left: calc(100% - var(--h) * .32); height: var(--h); width: 0; pointer-events: none; }
+.sheet-who .cutout { position: absolute; bottom: 0; left: 0; translate: -50% 0; height: 100%; width: auto; max-width: none; filter: drop-shadow(-3px 0 6px #1f141830); }
+
+.pile-turn { display: flex; align-items: center; justify-content: center; gap: 22px; font-size: 22px; }
+.pile-turn span { min-width: 3.4em; text-align: center; }
+.pile-turn button { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--card); box-shadow: var(--lift-1); transition: transform .25s var(--ease), background .25s, color .25s, box-shadow .25s; }
+.pile-turn button:hover { background: var(--ink); color: var(--card-high); box-shadow: var(--lift-2); transform: translateY(-2px); }
+.pile-turn button:active { transform: translateY(0); }
+
+@media (max-width: 560px) {
+  .pile-stage { height: 600px; }
+  .sheet { --h: 56cqw; }
+  .sheet-print { padding-bottom: 16px; }
+  .sheet header { height: 76px; padding-right: 100px; }
+  .sheet .stamp { top: 16px; right: -8px; }
+  .sheet-head { margin-top: 14px; }
+  .sheet footer { width: calc(100% - var(--h) * .68); }
+  .sheet-what { font-size: 15px; }
+  .sheet-quote { font-size: 14px; }
+}

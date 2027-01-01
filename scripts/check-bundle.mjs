@@ -1,5 +1,5 @@
-// Runs after `npm run build` and fails it if the built site contains anything
-// that looks like an OpenAI key or a call to OpenAI. Everything in dist/ is public.
+// Runs after `npm run build` and fails it if the built site contains a key from .env, anything that looks
+// like a key, or a call to one of the paid services the pipeline uses. Everything in dist/ is public.
 //
 // Usage: node scripts/check-bundle.mjs [dir]   (default: dist)
 
@@ -10,7 +10,9 @@ const dir = path.resolve(process.argv[2] || 'dist');
 
 // Key shapes (sk-..., sk-proj-...) and API hosts.
 const KEY = /\bsk-(?:proj-|svcacct-|admin-)?[A-Za-z0-9_-]{20,}/;
-const HOST = /api\.(?:openai\.com|typesafe\.ai)/i;
+const HOST = /api\.(?:exa\.ai|typesafe\.ai|openai\.com)/i;
+const SECRETS = (fs.existsSync('.env') ? fs.readFileSync('.env', 'utf8') : '').split('\n')
+  .map((line) => line.match(/^\s*[A-Z_]*(?:KEY|TOKEN|SECRET)\s*=\s*["']?([^"'\s#]{12,})/)?.[1]).filter(Boolean);
 const TEXT = new Set(['.js', '.mjs', '.css', '.html', '.json', '.map', '.txt', '.svg']);
 
 if (!fs.existsSync(dir)) {
@@ -35,7 +37,8 @@ const walk = (current) => {
         const masked = `${key[0].slice(0, 8)}…${key[0].slice(-4)}`;
         problems.push(`${path.relative(dir, file)}: looks like an API key (${masked})`);
       }
-      if (HOST.test(text)) problems.push(`${path.relative(dir, file)}: mentions api.openai.com`);
+      if (SECRETS.some((secret) => text.includes(secret))) problems.push(`${path.relative(dir, file)}: contains a key from .env`);
+      if (HOST.test(text)) problems.push(`${path.relative(dir, file)}: calls a paid service`);
     }
   }
 };
@@ -47,4 +50,4 @@ if (problems.length) {
   for (const problem of problems) console.error(`  - ${problem}`);
   process.exit(1);
 }
-console.log(`check-bundle: ${checked} files in ${path.relative(process.cwd(), dir) || dir}, no API key and no api.openai.com.`);
+console.log(`check-bundle: ${checked} files in ${path.relative(process.cwd(), dir) || dir}, no key and no call to a paid service.`);

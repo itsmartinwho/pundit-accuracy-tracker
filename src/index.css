@@ -1,259 +1,51 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import '@fontsource-variable/archivo/wdth.css';
 
-/* ── Tokens ──────────────────────────────────────────────────────────────
-   Newsprint paper, blue-black ink, and one accent: the editor's blue pencil.
-   The pencil marks what the page wants read first (an average, the current
-   page, focus); everything else is ink at a lower step. Colours are HSL
-   triplets so the shadcn primitives pick them up through hsl(var(--…)).
-   Contrast on paper: ink 16:1, ink-soft 8.6:1, muted 5.1:1, pencil 6.7:1,
-   input rule 3.4:1. */
-@layer base {
-  :root {
-    --background: 42 35.7% 94.5%; /* paper #F6F3EC */
-    --foreground: 240 9.8% 10%; /* ink #17171C */
-
-    --card: 48 38.5% 97.5%; /* #FBFAF6 */
-    --card-foreground: 240 9.8% 10%;
-    --popover: 48 38.5% 97.5%;
-    --popover-foreground: 240 9.8% 10%;
-
-    --primary: 240 9.8% 10%;
-    --primary-foreground: 42 35.7% 94.5%;
-    --secondary: 42.9 26.9% 89.8%; /* #ECE8DE */
-    --secondary-foreground: 240 9.8% 10%;
-    --muted: 42.9 26.9% 89.8%;
-    --muted-foreground: 43.6 5.5% 39.4%; /* #6A675F */
-    --accent: 226.7 47.4% 92.5%; /* pencil tint #E3E7F5 */
-    --accent-foreground: 229.4 64.8% 47.8%;
-    --destructive: 8 64% 38%;
-    --destructive-foreground: 42 35.7% 94.5%;
-
-    --border: 42.4 18.3% 81.8%; /* hairline #D9D4C8 */
-    --input: 40 4.7% 50.2%; /* #86827A */
-    --ring: 229.4 64.8% 47.8%;
-    --radius: 2px;
-
-    --ink-soft: 250 4.2% 28.2%; /* #46454B */
-    --pencil: 229.4 64.8% 47.8%; /* #2B47C9 */
-    --pencil-tint: 226.7 47.4% 92.5%;
-
-    /* One distance from the screen's edge to the first thing on it. */
-    --gutter: clamp(16px, 4vw, 40px);
-    --ease: cubic-bezier(0.165, 0.84, 0.44, 1);
-  }
-
-  * {
-    @apply border-border;
-  }
-
-  html {
-    -webkit-text-size-adjust: 100%;
-  }
-
-  body {
-    @apply bg-background text-foreground font-text;
-    font-size: 17px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  ::selection {
-    background: hsl(var(--pencil-tint));
-  }
-
-  a {
-    text-underline-offset: 3px;
-    text-decoration-thickness: 1px;
-  }
-
-  :focus-visible {
-    outline: 2px solid hsl(var(--ring));
-    outline-offset: 3px;
-    border-radius: 1px;
-  }
+:root {
+  --paper: #f9d6c8;
+  --paper-deep: #f3c3b1;
+  --card: #fdece4;
+  --card-high: #fff6f1;
+  --ink: #1f1418;
+  --ink-2: #5d444a;
+  --ink-3: #8a6a6d;
+  --rule: #1f141824;
+  --right: #0b6b45;
+  --right-soft: #0b6b4526;
+  --wrong: #c8143c;
+  --close-stripes: repeating-linear-gradient(135deg, var(--right) 0 3px, #f9d6c800 3px 6px);
+  --edge: clamp(20px, 3.4vw, 52px);
+  --lift-1: 0 1px 0 #ffffff99 inset, 0 1px 2px #5a1f1a1f, 0 6px 16px -8px #5a1f1a40;
+  --lift-2: 0 1px 0 #ffffffb3 inset, 0 2px 4px #5a1f1a1f, 0 24px 44px -18px #5a1f1a73;
+  --ease: cubic-bezier(.22, .8, .24, 1);
+  color-scheme: light;
 }
 
-/* ── Type registers ──────────────────────────────────────────────────────
-   Names     Instrument Serif: the wordmark, page titles, people, section titles.
-   Sentences Newsreader: predictions, outcomes, anything read as prose.
-   Labels    IBM Plex Mono in small tracked capitals: nav, labels, dates,
-             categories, and every figure, set tabular.
-   One weight each. Hierarchy is size, tracking and colour, never bold. */
-@layer components {
-  .t-name {
-    @apply font-name font-normal;
-    letter-spacing: -0.01em;
-    line-height: 1;
-  }
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { background: var(--paper); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 17px/1.45 'Archivo Variable', system-ui, sans-serif; color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img, svg { display: block; }
+button, input, select { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-radius: 0; }
+button { cursor: pointer; text-align: inherit; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; padding: 0; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 3px; }
+::selection { background: var(--ink); color: var(--paper); }
 
-  .t-label {
-    @apply font-label text-muted-foreground;
-    font-size: 11px;
-    line-height: 1.45;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
+/* Type. Three widths of one family: poster for headlines and big numbers, cond for claims and names, normal for the rest. */
+.poster { font-stretch: 62%; font-weight: 900; line-height: .86; letter-spacing: -.012em; text-transform: uppercase; }
+.cond { font-stretch: 72%; font-weight: 680; line-height: 1.08; letter-spacing: -.004em; }
+.num { font-variant-numeric: tabular-nums; }
+.small { font-size: 14px; line-height: 1.35; }
+.quiet { color: var(--ink-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-  .t-figure {
-    @apply font-label;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: 0;
-  }
+.wrap { width: 100%; max-width: 1520px; margin-inline: auto; padding-inline: var(--edge); }
+.section { padding-top: clamp(72px, 9vw, 132px); }
+.section > header { display: flex; align-items: end; justify-content: space-between; gap: 20px 40px; flex-wrap: wrap; margin-bottom: clamp(24px, 3vw, 40px); }
+.section h2 { font-size: clamp(44px, 6.2vw, 92px); }
 
-  .shell {
-    width: 100%;
-    max-width: 1320px;
-    margin-inline: auto;
-    padding-inline: var(--gutter);
-  }
-
-  .skip-link {
-    @apply t-label bg-foreground text-background;
-    position: absolute;
-    left: var(--gutter);
-    top: -40px;
-    padding: 8px 12px;
-    z-index: 50;
-  }
-  .skip-link:focus {
-    top: 8px;
-  }
-
-  /* The current nav item is underlined in pencil. */
-  .nav-link {
-    @apply t-label;
-    text-decoration: none;
-    padding-block: 6px;
-    background-image: linear-gradient(hsl(var(--pencil)), hsl(var(--pencil)));
-    background-size: 0 1.5px;
-    background-repeat: no-repeat;
-    background-position: 0 100%;
-    transition: background-size 0.35s var(--ease), color 0.2s;
-  }
-  .nav-link:hover {
-    @apply text-foreground;
-  }
-  .nav-link[aria-current="page"] {
-    @apply text-foreground;
-    background-size: 100% 1.5px;
-  }
-
-  /* "Illustrative": the at-a-glance flag on every page. A hatched swatch (the
-     same hatch as the demo-data note) and the word, in pencil. */
-  .flag {
-    @apply t-label inline-flex items-center gap-2 whitespace-nowrap text-pencil;
-    font-size: 10.5px;
-    padding: 3px 8px 3px 4px;
-    border: 1px solid hsl(var(--pencil) / 0.55);
-    border-radius: 2px;
-    text-decoration: none;
-    transition: background-color 0.2s;
-  }
-  .flag:hover {
-    background: hsl(var(--pencil-tint));
-  }
-  .flag::before {
-    content: "";
-    width: 10px;
-    height: 10px;
-    flex: none;
-    background: repeating-linear-gradient(-45deg, hsl(var(--pencil)) 0 1px, transparent 1px 3.5px);
-  }
-
-  .hatch {
-    background: repeating-linear-gradient(-45deg, hsl(var(--pencil) / 0.7) 0 1px, transparent 1px 5px);
-  }
-
-  .link-quiet {
-    @apply underline decoration-border hover:decoration-foreground;
-    text-decoration-thickness: 1px;
-    transition: text-decoration-color 0.2s;
-  }
-
-  /* Rows arrive with a short rise; none under reduced motion. */
-  .rise {
-    animation: rise 0.7s var(--ease) both;
-  }
-
-  /* The ratings strip: one dot per rated prediction, stacked in 0.1 bins on a
-     1-to-3 scale, and the average as a pencil rule. */
-  .strip {
-    position: relative;
-    margin-inline: 4px;
-  }
-  .strip-base {
-    position: absolute;
-    left: -4px;
-    right: -4px;
-    bottom: 0;
-    border-top: 1px solid hsl(var(--border));
-  }
-  .strip-guide {
-    position: absolute;
-    top: 6px;
-    bottom: 0;
-    border-left: 1px dotted hsl(var(--input) / 0.55);
-  }
-  .strip-dot {
-    position: absolute;
-    width: var(--d, 5px);
-    height: var(--d, 5px);
-    margin-left: calc(var(--d, 5px) / -2);
-    border-radius: 50%;
-    background: hsl(var(--foreground));
-  }
-  .strip-mean {
-    position: absolute;
-    top: 0;
-    bottom: -3px;
-    width: 2px;
-    margin-left: -1px;
-    background: hsl(var(--pencil));
-  }
-  .strip .strip-dot {
-    animation: fade 0.6s var(--ease) both;
-  }
-  .strip .strip-mean {
-    animation: grow 0.7s var(--ease) 0.15s both;
-    transform-origin: bottom;
-  }
-
-  /* Hide visually, keep for screen readers. */
-  .sr-only-focusable:not(:focus):not(:focus-within) {
-    @apply sr-only;
-  }
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-@keyframes fade {
-  from {
-    opacity: 0;
-  }
-}
-@keyframes grow {
-  from {
-    transform: scaleY(0);
-  }
-}
+.card { background: var(--card); border-radius: 6px; box-shadow: var(--lift-1); }
 
 @media (prefers-reduced-motion: reduce) {
-  .rise,
-  .strip .strip-dot,
-  .strip .strip-mean,
-  .nav-link {
-    animation: none !important;
-    transition: none !important;
-  }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }

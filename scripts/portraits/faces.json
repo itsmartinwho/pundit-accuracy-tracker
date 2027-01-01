@@ -1,0 +1,241 @@
+{
+ "anderson-cooper": {
+  "eyesX": 583,
+  "eyesY": 727,
+  "chinY": 1435,
+  "zoom": 1.14,
+  "shift": 0
+ },
+ "ann-coulter": {
+  "eyesX": 590,
+  "eyesY": 368,
+  "chinY": 673,
+  "zoom": 1,
+  "shift": 0
+ },
+ "ben-shapiro": {
+  "eyesX": 642,
+  "eyesY": 717,
+  "chinY": 1342,
+  "zoom": 1.06,
+  "shift": 0
+ },
+ "cathie-wood": {
+  "eyesX": 704,
+  "eyesY": 478,
+  "chinY": 708,
+  "zoom": 0.86,
+  "shift": 0
+ },
+ "dick-morris": {
+  "eyesX": 433,
+  "eyesY": 488,
+  "chinY": 892,
+  "zoom": 1,
+  "shift": 0
+ },
+ "elon-musk": {
+  "eyesX": 695,
+  "eyesY": 568,
+  "chinY": 1050,
+  "zoom": 1,
+  "shift": 0
+ },
+ "ezra-klein": {
+  "eyesX": 787,
+  "eyesY": 523,
+  "chinY": 902,
+  "zoom": 0.95,
+  "shift": 0
+ },
+ "fred-wilson": {
+  "eyesX": 1254,
+  "eyesY": 1344,
+  "chinY": 2289,
+  "zoom": 1,
+  "shift": 40
+ },
+ "gary-marcus": {
+  "eyesX": 567,
+  "eyesY": 313,
+  "chinY": 442,
+  "zoom": 0.88,
+  "shift": 4
+ },
+ "james-kunstler": {
+  "eyesX": 234,
+  "eyesY": 153,
+  "chinY": 330,
+  "zoom": 1,
+  "shift": 0
+ },
+ "jim-cramer": {
+  "eyesX": 641,
+  "eyesY": 520,
+  "chinY": 919,
+  "zoom": 1,
+  "shift": 0
+ },
+ "joe-rogan": {
+  "eyesX": 193,
+  "eyesY": 179,
+  "chinY": 354,
+  "zoom": 1.06,
+  "shift": 0
+ },
+ "john-battelle": {
+  "eyesX": 402,
+  "eyesY": 196,
+  "chinY": 405,
+  "zoom": 1,
+  "shift": 0
+ },
+ "krystal-ball": {
+  "eyesX": 245,
+  "eyesY": 201,
+  "chinY": 366,
+  "zoom": 1,
+  "shift": 0
+ },
+ "matt-stoller": {
+  "eyesX": 1274,
+  "eyesY": 1137,
+  "chinY": 1859,
+  "zoom": 1,
+  "shift": 0
+ },
+ "matt-yglesias": {
+  "eyesX": 721,
+  "eyesY": 609,
+  "chinY": 1069,
+  "zoom": 1,
+  "shift": 0
+ },
+ "nate-silver": {
+  "eyesX": 554,
+  "eyesY": 544,
+  "chinY": 948,
+  "zoom": 1,
+  "shift": 0
+ },
+ "newt-gingrich": {
+  "eyesX": 687,
+  "eyesY": 642,
+  "chinY": 1153,
+  "zoom": 1.06,
+  "shift": 0
+ },
+ "nouriel-roubini": {
+  "eyesX": 584,
+  "eyesY": 291,
+  "chinY": 513,
+  "zoom": 0.96,
+  "shift": -14
+ },
+ "paul-krugman": {
+  "eyesX": 337,
+  "eyesY": 379,
+  "chinY": 718,
+  "zoom": 1.12,
+  "shift": 0
+ },
+ "peter-schiff": {
+  "eyesX": 551,
+  "eyesY": 350,
+  "chinY": 714,
+  "zoom": 1,
+  "shift": -6
+ },
+ "peter-zeihan": {
+  "eyesX": 148,
+  "eyesY": 212,
+  "chinY": 429,
+  "zoom": 1.34,
+  "shift": 0
+ },
+ "rachel-maddow": {
+  "eyesX": 780,
+  "eyesY": 665,
+  "chinY": 1191,
+  "zoom": 1.04,
+  "shift": 0
+ },
+ "richard-hanania": {
+  "eyesX": 120,
+  "eyesY": 138,
+  "chinY": 254,
+  "zoom": 1,
+  "shift": 50
+ },
+ "robert-cringely": {
+  "eyesX": 747,
+  "eyesY": 543,
+  "chinY": 805,
+  "zoom": 1,
+  "shift": 8,
+  "keep": [
+   820,
+   640
+  ]
+ },
+ "robert-reich": {
+  "eyesX": 730,
+  "eyesY": 504,
+  "chinY": 881,
+  "zoom": 1,
+  "shift": 0
+ },
+ "scott-galloway": {
+  "eyesX": 210,
+  "eyesY": 83,
+  "chinY": 148,
+  "zoom": 0.86,
+  "shift": 0
+ },
+ "scott-sumner": {
+  "eyesX": 361,
+  "eyesY": 309,
+  "chinY": 637,
+  "zoom": 1,
+  "shift": 22
+ },
+ "sean-hannity": {
+  "eyesX": 232,
+  "eyesY": 261,
+  "chinY": 452,
+  "zoom": 1,
+  "shift": 0
+ },
+ "tucker-carlson": {
+  "eyesX": 578,
+  "eyesY": 535,
+  "chinY": 1004,
+  "zoom": 1,
+  "shift": 0
+ },
+ "victor-davis-hanson": {
+  "eyesX": 525,
+  "eyesY": 237,
+  "chinY": 461,
+  "zoom": 0.95,
+  "shift": 0,
+  "keep": [
+   812,
+   520
+  ]
+ },
+ "wayne-root": {
+  "eyesX": 594,
+  "eyesY": 746,
+  "chinY": 1424,
+  "zoom": 1,
+  "shift": 60
+ },
+ "zvi-mowshowitz": {
+  "eyesX": 2884,
+  "eyesY": 1047,
+  "chinY": 1690,
+  "zoom": 1,
+  "shift": 0
+ }
+}

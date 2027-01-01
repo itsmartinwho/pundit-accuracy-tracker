@@ -1,0 +1,41 @@
+.same > ol { display: grid; gap: 14px; }
+.same-row { position: relative; display: grid; grid-template-columns: clamp(180px, 19vw, 280px) minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(20px, 3vw, 48px); align-items: end; padding: 18px clamp(16px, 2vw, 28px) 16px; }
+.same-q { align-self: center; }
+.same-q h3 { font-size: clamp(27px, 2.5vw, 36px); line-height: 1; text-wrap: balance; }
+.same-q span { display: block; margin-top: 4px; font-size: 20px; color: var(--ink-2); }
+
+.same-side { min-width: 0; }
+/* Faces close up as a side fills, down to half over each other, then shrink so everyone keeps to the one line. */
+.same-side ul { display: flex; align-items: end; min-height: 76px; padding-inline: 4px; }
+.same-side li { flex: none; width: min(56px, calc(100% / (1 + (var(--n) - 1) * .52))); }
+.same-side li + li { margin-left: min(-6px, calc((100% - min(56px, 100% / (1 + (var(--n) - 1) * .52)) * var(--n)) / (var(--n) - 1))); }
+/* With six or fewer there is room to stand apart, each with a name. */
+.same-side .same-few li { width: min(78px, calc(100% / var(--n))); margin-left: 0; }
+.same-few .bust { width: 56px; margin-inline: auto; }
+.same-few span { display: block; padding: 5px 0 6px; font-size: 16px; line-height: 1; text-align: center; white-space: nowrap; }
+.same-face { display: block; position: relative; transform-origin: 50% 100%; transition: transform .25s var(--ease), opacity .25s, filter .25s; }
+.same-face .bust { filter: drop-shadow(2px 0 3px #1f14183d); }
+.same-on { transform: scale(1.18); z-index: 2; }
+.same-dim { opacity: .2; filter: contrast(.4) brightness(1.3); }
+
+/* The line they stand on: solid for what happened, hollow for what did not. */
+.same-label { display: flex; align-items: center; gap: 9px; padding-top: 9px; font-size: 22px; border-top: 6px solid var(--ink-3); }
+.same-got .same-label { border-color: var(--right); }
+.same-missed .same-label { position: relative; border-top: 0; padding-top: 15px; color: var(--ink-2); }
+.same-missed .same-label::before { content: ''; position: absolute; inset: 0 0 auto; height: 6px; border: solid var(--wrong); border-width: 1.5px; }
+
+.same-card { position: absolute; z-index: 10; left: clamp(8px, calc(var(--x) - 150px), calc(100% - 308px)); width: 300px; padding: 14px 16px 16px; background: var(--card-high); box-shadow: var(--lift-2); pointer-events: none; animation: same-card .2s var(--ease); }
+.same-card b { display: block; font-size: 24px; }
+.same-card p { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 20px; text-wrap: pretty; }
+@keyframes same-card { from { opacity: 0; transform: translateY(6px); } }
+
+@media (max-width: 900px) {
+  .same-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 20px; }
+  .same-q { grid-column: 1 / -1; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; padding-bottom: 6px; }
+  .same-q span { margin: 0; }
+}
+@media (max-width: 560px) {
+  .same-row { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+  .same-q { padding-bottom: 0; }
+  .same-card { width: min(300px, calc(100% - 16px)); left: clamp(8px, calc(var(--x) - 150px), max(8px, calc(100% - 308px))); }
+}
